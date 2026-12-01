@@ -194,24 +194,18 @@
     最近の CoderDojo
   </h2>
   <br>
-  <ul class="list" style="list-style: none;">
+  <%# /news と同じカードで、新しい順に並べる（件数は HomeController の limit） %>
+  <div class="card-grid">
     <% @news_items.each do |news| %>
-      <li>
-        <% if news.internal_link? %>
-          <%= link_to news.link_url do %>
-            <%= news.formatted_title %>
-          <% end %>
-        <% else %>
-          <%= link_to news.link_url, target: '_blank' do %>
-            <%= news.formatted_title %>
-            <i class="far fa-external-link external-link-icon"></i>
-          <% end %>
-        <% end %>
-      </li>
+      <%= render 'shared/card_grid_item', href: news.link_url, title: news.formatted_title,
+                 image: news.card_image, placeholder: news.card_placeholder,
+                 external: !news.internal_link? %>
     <% end %>
-  </ul>
+  </div>
 
-  <%= render 'shared/dojo_letter_signup' %>
+  <div style="margin-top: 50px;">
+    <%= render 'shared/dojo_letter_signup' %>
+  </div>
 
   <div class="btn-cover" style="margin-top: 40px;">
     <a class="btn-blue" href="<%= news_index_path %>">
