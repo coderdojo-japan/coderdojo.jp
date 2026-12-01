@@ -64,7 +64,7 @@ end
 
 group :development, :test do
   gem 'rake'
-  gem 'rspec-rails', '~> 8.0.4'
+  gem 'rspec-rails', '~> 8.1.0'
   gem 'rspec-retry'
 
   gem 'capybara'
