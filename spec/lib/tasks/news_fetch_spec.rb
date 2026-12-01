@@ -78,4 +78,32 @@ RSpec.describe 'fetch_og_image' do
 
     expect(send(:fetch_og_image, 'https://prtimes.example.com/1')).to be_nil
   end
+
+  [Net::OpenTimeout, SocketError, OpenSSL::SSL::SSLError, Errno::ECONNREFUSED].each do |error|
+    it "通信の例外（#{error}）でも、記事の取り込みを止めずに nil を返す" do
+      allow(Net::HTTP).to receive(:get_response).and_raise(error)
+
+      expect(send(:fetch_og_image, 'https://prtimes.example.com/1')).to be_nil
+    end
+  end
+end
+
+RSpec.describe 'og_image_for' do
+  before(:all) do
+    Rake.application = Rake::Application.new
+    Rails.application.load_tasks
+  end
+
+  it '前回の news.yml に画像があれば、取り直さずに引き継ぐ（取れない日に画像が消えないように）' do
+    expect(Net::HTTP).not_to receive(:get_response)
+
+    expect(send(:og_image_for, 'https://prtimes.example.com/1', { 'https://prtimes.example.com/1' => 'https://img.example.com/old.png' }))
+      .to eq 'https://img.example.com/old.png'
+  end
+
+  it '前回の画像が無い記事だけ、記事のページから取る' do
+    allow(self).to receive(:fetch_og_image).with('https://prtimes.example.com/2') { 'https://img.example.com/new.png' }
+
+    expect(send(:og_image_for, 'https://prtimes.example.com/2', {})).to eq 'https://img.example.com/new.png'
+  end
 end
