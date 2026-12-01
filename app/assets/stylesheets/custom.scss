@@ -1159,6 +1159,16 @@ section {
 .card-grid-article {
   min-width: 0;
 }
+.card-grid-year {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 22px;
+  text-align: center;
+
+  &:first-child {
+    padding-top: 0;
+  }
+}
 .card-grid-item {
   display: block;
   height: 100%;

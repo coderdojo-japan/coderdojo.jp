@@ -31,6 +31,19 @@ class News < ApplicationRecord
     "#{emoji} #{title}"
   end
 
+  # 一覧のカードの画像。取り込みで得た画像が無く、ポッドキャストの回なら、その回の一覧用の画像を使う
+  def card_image
+    return image_url if image_url.present?
+
+    episode_id = url[%r{/podcasts/(\d+)\z}, 1]
+    Podcast.new(id: episode_id.to_i).thumbnail if episode_id
+  end
+
+  # 画像の無いカードに出す文字（DojoLetter は号数、ほかは日付）
+  def card_placeholder
+    title[/\ADojoLetter Vol\.\d+/] || published_at&.strftime('%m/%d')
+  end
+
   def link_url
     # Convert absolute podcast URLs to relative paths for local development
     if url.match?(URL_PODCAST) && url.match?(URL_ROOT)

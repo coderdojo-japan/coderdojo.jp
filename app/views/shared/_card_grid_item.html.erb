@@ -1,13 +1,14 @@
-<%# 一覧のカード（yasslab.jp のお知らせのカードと同じ形）。image が無ければ日付のプレースホルダーを出す %>
+<%# 一覧のカード（yasslab.jp のお知らせのカードと同じ形）。image が無ければ placeholder（既定は日付）を出す %>
+<% placeholder = local_assigns[:placeholder] || local_assigns[:date]&.strftime('%m/%d') %>
 <article class="card-grid-article">
-  <a class="card-grid-item" href="<%= href %>">
+  <a class="card-grid-item" href="<%= href %>"<%= ' target="_blank"'.html_safe if local_assigns[:external] %>>
     <% if image.present? %>
       <span class="card-grid-image">
         <img src="<%= image %>" alt="<%= title %>" loading="lazy">
       </span>
     <% else %>
       <span class="card-grid-image card-grid-image-placeholder">
-        <span><%= date&.strftime('%m/%d') %></span>
+        <span><%= placeholder %></span>
       </span>
     <% end %>
     <span class="card-grid-body">
