@@ -49,4 +49,18 @@ namespace :podcasts do
     logger.info('==== END podcasts:upsert ====')
     true
   end
+
+  desc '一覧のカード用に、各回の表紙から幅 640px の webp（public/podcasts/thumbs/<id>.webp）を作る（要 ImageMagick）'
+  task thumbnails: :environment do
+    dir = Rails.root.join(Podcast::DIR_PATH, 'thumbs')
+    FileUtils.mkdir_p(dir)
+    Dir.glob("#{Podcast::DIR_PATH}/*.md").map { File.basename(it, '.md').to_i }.sort.each do |id|
+      cover = Podcast.new(id: id).cover or next
+      out   = dir.join("#{id}.webp")
+      next if out.exist? && out.mtime >= File.mtime("public#{cover}")
+
+      system('magick', "public#{cover}", '-resize', '640x', '-strip', '-quality', '80', out.to_s, exception: true)
+      puts "#{cover} -> #{out.relative_path_from(Rails.root)}"
+    end
+  end
 end

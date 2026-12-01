@@ -37,11 +37,12 @@
 
 
     <h3 id="episodes" style="text-align: center; padding-top: 70px; padding-bottom: 10px; margin-top: 50px;">📻 これまでの収録</h3>
-    <ul style="font-size: 120%">
+    <div class="card-grid">
       <% @episodes.each do |episode| %>
-	<li><%= link_to episode.title, podcast_path(episode) %></li>
+        <%= render 'shared/card_grid_item', href: podcast_path(episode), title: episode.title,
+                   image: episode.thumbnail, date: episode.published_date %>
       <% end %>
-    </ul>
+    </div>
   </section>
 
   <br>

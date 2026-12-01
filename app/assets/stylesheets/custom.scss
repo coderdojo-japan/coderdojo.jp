@@ -1141,3 +1141,80 @@ section {
     opacity: var(--tooltip-opacity, .9);
   }
 }
+
+// 一覧のカード（yasslab.jp のお知らせのカードと同じ形。/podcasts の「これまでの収録」）
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0 auto;
+  text-align: left;
+
+  @media (max-width: 767px) {
+    gap: 12px;
+  }
+}
+.card-grid-article {
+  min-width: 0;
+}
+.card-grid-item {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  color: #222;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover,
+  &:focus {
+    color: #222;
+    text-decoration: none;
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.14);
+  }
+}
+.card-grid-image {
+  display: block;
+  aspect-ratio: 16 / 9; // DojoCast の表紙は 16:9（yasslab.jp は OGP の 128:67）。下の題字が切れないように合わせる
+  background: #f3f5f8;
+  overflow: hidden;
+
+  // サイト全体の img（高さ auto・角丸 10px）を上書きする
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+  }
+}
+.card-grid-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2275ca, #00176e);
+  color: white;
+  font-weight: 700;
+  font-size: 180%;
+}
+.card-grid-body {
+  display: block;
+  padding: 14px 16px 18px;
+
+  @media (max-width: 767px) {
+    padding: 10px 10px 12px;
+  }
+}
+.card-grid-title {
+  display: block;
+  font-size: 105%;
+  font-weight: 700;
+  line-height: 1.55;
+
+  @media (max-width: 767px) {
+    font-size: 82%;
+    line-height: 1.45;
+  }
+}

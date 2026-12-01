@@ -1,0 +1,17 @@
+<%# 一覧のカード（yasslab.jp のお知らせのカードと同じ形）。image が無ければ日付のプレースホルダーを出す %>
+<article class="card-grid-article">
+  <a class="card-grid-item" href="<%= href %>">
+    <% if image.present? %>
+      <span class="card-grid-image">
+        <img src="<%= image %>" alt="<%= title %>" loading="lazy">
+      </span>
+    <% else %>
+      <span class="card-grid-image card-grid-image-placeholder">
+        <span><%= date&.strftime('%m/%d') %></span>
+      </span>
+    <% end %>
+    <span class="card-grid-body">
+      <span class="card-grid-title"><%= title %></span>
+    </span>
+  </a>
+</article>
