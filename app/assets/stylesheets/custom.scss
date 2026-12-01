@@ -1146,12 +1146,12 @@ section {
 .card-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
+  gap: 48px 32px; // 縦 横
   margin: 0 auto;
   text-align: left;
 
   @media (max-width: 767px) {
-    gap: 12px;
+    gap: 28px 14px;
   }
 }
 .card-grid-article {
@@ -1201,7 +1201,7 @@ section {
 }
 .card-grid-body {
   display: block;
-  padding: 14px 16px 18px;
+  padding: 18px 20px 22px;
 
   @media (max-width: 767px) {
     padding: 10px 10px 12px;
