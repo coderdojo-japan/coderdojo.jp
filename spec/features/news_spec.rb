@@ -11,10 +11,11 @@ RSpec.feature "NewsSection", type: :feature do
       expect(page).to have_link(href: news_item.url)
       expect(page).to have_content(news_item.title)
       expect(page).to have_selector("a[target='_blank']")
+      expect(page).to have_link('全ての記事を読む', href: news_index_path)
     end
   end
 
-  # /news と同じカードで、新しい順に 6 件だけ並べる（続きは「過去の記事を読む」から）
+  # /news と同じカードで、新しい順に 6 件だけ並べる（続きは「全ての記事を読む」から）
   scenario "新しい 6 件を、/news と同じカードで並べる" do
     6.times { |i| create(:news, title: "記事 #{i}", published_at: (i + 2).days.ago) }
 
