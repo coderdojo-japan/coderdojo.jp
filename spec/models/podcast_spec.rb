@@ -5,6 +5,23 @@ RSpec.describe Podcast, :type => :model do
     @podcast = create(:podcast)
   end
 
+  describe 'thumbnail' do
+    it '一覧用の小さい画像があれば、それを返す' do
+      allow(File).to receive(:exist?).and_call_original
+      allow(File).to receive(:exist?).with("public/podcasts/thumbs/#{@podcast.id}.webp") { true }
+
+      expect(@podcast.thumbnail).to eq("/podcasts/thumbs/#{@podcast.id}.webp")
+    end
+
+    it '小さい画像が無ければ、表紙を返す' do
+      allow(File).to receive(:exist?).and_call_original
+      allow(File).to receive(:exist?).with("public/podcasts/thumbs/#{@podcast.id}.webp") { false }
+      allow(@podcast).to receive(:cover) { "/podcasts/#{@podcast.id}.png" }
+
+      expect(@podcast.thumbnail).to eq("/podcasts/#{@podcast.id}.png")
+    end
+  end
+
   # instance methods
   it 'path' do
     expect(@podcast.path).to eq("public/podcasts/#{@podcast.id}.md")

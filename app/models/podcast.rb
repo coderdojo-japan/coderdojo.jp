@@ -31,6 +31,12 @@ class Podcast < ApplicationRecord
     cover.blank? ? nil : cover.first[6..]
   end
 
+  # 一覧のカード用の画像。小さい webp（rails podcasts:thumbnails で作る）が無ければ表紙を使う
+  def thumbnail
+    thumb = "#{DIR_PATH}/thumbs/#{id}.webp"
+    File.exist?(thumb) ? thumb.delete_prefix('public') : cover
+  end
+
   def content
     exist? ? File.read(path) : ''
   end

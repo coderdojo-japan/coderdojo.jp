@@ -12,6 +12,32 @@ RSpec.feature 'Podcasts', type: :feature do
       expect(page).to have_http_status(:success)
     end
 
+    scenario 'これまでの収録は、画像と題名のカードで並ぶ（yasslab.jp のお知らせと同じ形）' do
+      @podcast = create(:podcast, title: '036 - DojoCon Japan 2026 ふりかえり')
+      allow(@podcast).to receive(:exist?) { true }
+      allow(@podcast).to receive(:content) { "title\nhttps://www.youtube.com/watch?v=test123\n" }
+      allow(@podcast).to receive(:thumbnail) { "/podcasts/thumbs/#{@podcast.id}.webp" }
+      allow(Podcast).to  receive(:order).and_return([@podcast].reverse)
+
+      visit '/podcasts'
+      card = find("#episodes + .card-grid a.card-grid-item[href='#{podcast_path(@podcast)}']")
+      expect(card).to have_css("img[src='/podcasts/thumbs/#{@podcast.id}.webp'][loading='lazy'][alt='036 - DojoCon Japan 2026 ふりかえり']")
+      expect(card).to have_css('.card-grid-title', text: '036 - DojoCon Japan 2026 ふりかえり')
+    end
+
+    scenario '画像の無い回は、日付のプレースホルダーのカードになる' do
+      @podcast = create(:podcast, title: '000 - 画像なし', published_date: Date.new(2026, 12, 1))
+      allow(@podcast).to receive(:exist?) { true }
+      allow(@podcast).to receive(:content) { "title\nhttps://www.youtube.com/watch?v=test123\n" }
+      allow(@podcast).to receive(:thumbnail) { nil }
+      allow(Podcast).to  receive(:order).and_return([@podcast].reverse)
+
+      visit '/podcasts'
+      card = find("a.card-grid-item[href='#{podcast_path(@podcast)}']")
+      expect(card).to have_css('.card-grid-image-placeholder', text: '12/01')
+      expect(card).to have_css('.card-grid-title', text: '000 - 画像なし')
+    end
+
     scenario 'Charter should be exist' do
       @podcast = create(:podcast)
       allow(@podcast).to receive(:exist?) { true }
