@@ -1,4 +1,8 @@
 ---
+- id: 202
+  url: https://coderdojo.jp/podcasts/36
+  title: 036 - DojoCon Japan 2026 ふりかえり — キーノートワークショップ、AI と CoderDojo、「14年ぶり」の再会
+  published_at: '2026-12-01T09:00:00+09:00'
 - id: 201
   url: https://news.coderdojo.jp/2026/11/07/dojoletter-vol-102-2026%e5%b9%b409%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.102 2026年09月号
@@ -11,6 +15,7 @@
   url: https://prtimes.jp/main/html/rd/p/000000022.000038935.html
   title: AI × 教育に関する国際サミット『Raspberry Fields』の参加報告書を公開。日本を含む45ヶ国・200名以上が英国ケンブリッジに集まり、「子どもと AI 教育のこれから」について議論。
   published_at: '2026-09-30T23:30:03+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/22/38935-22-02c105a0c5137be82af7625fc681bca3-1200x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 198
   url: https://news.coderdojo.jp/2026/09/13/dojoletter-vol-100-2026%e5%b9%b407%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.100 2026年07月号
@@ -19,6 +24,7 @@
   url: https://news.coderdojo.jp/2026/08/10/450-uiapduino-to-coderdojo/
   title: 450 台の UIAPduino ボードを全国の CoderDojo 向けに寄贈
   published_at: '2026-08-10T17:50:27+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2026/08/UIAPduino_CoderDojo-768x768.jpg
 - id: 196
   url: https://news.coderdojo.jp/2026/08/02/dojoletter-vol-99-2026%e5%b9%b406%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.99 2026年06月号
@@ -35,6 +41,7 @@
   url: https://news.coderdojo.jp/2026/05/16/268-laptops-to-coderdojo/
   title: 米国系 IT 企業から CoderDojo へ、268 台のノート PC など寄贈
   published_at: '2026-05-16T23:30:08+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2026/05/2605_cover_v1-768x472.png
 - id: 192
   url: https://news.coderdojo.jp/2026/05/02/dojoletter-vol-96-2026%e5%b9%b403%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.96 2026年03月号
@@ -51,6 +58,7 @@
   url: https://prtimes.jp/main/html/rd/p/000000020.000038935.html
   title: 神山まるごと高専と CoderDojo Japan、学びの選択肢を広げられる環境づくりなどで連携
   published_at: '2026-03-10T21:00:01+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/20/38935-20-4cff737499fe310640ee60cd5f6a2cde-1800x800.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 188
   url: https://news.coderdojo.jp/2026/03/08/dojoletter-vol-94-2026%e5%b9%b401%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.94 2026年01月号
@@ -59,10 +67,12 @@
   url: https://prtimes.jp/main/html/rd/p/000000019.000038935.html
   title: CoderDojo Japan が NGOsource から ED 認証を取得。米国の財団など、国際的な協力・連携を進めやすい体制へ
   published_at: '2026-03-02T17:00:17+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/19/38935-19-69aefe061246b36c663130397a13e17e-1000x500.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 186
   url: https://news.coderdojo.jp/2026/02/22/pokemon-workshop-at-mitoukaigi/
   title: 未踏会議2026 MEET DAY にて「プログラミングでポケモンをうごかしてみよう」ワークショップ実施のお知らせ
   published_at: '2026-02-22T15:30:39+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2026/02/mitoukaigi-2026-ws-768x782.png
 - id: 185
   url: https://news.coderdojo.jp/2026/02/08/dojoletter-vol-93-2025%e5%b9%b412%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.93 2025年12月号
@@ -79,6 +89,7 @@
   url: https://news.coderdojo.jp/2025/12/14/162-laptops-to-coderdojo/
   title: 米国系 IT 企業から CoderDojo へ、162 台のノート PC 寄贈
   published_at: '2025-12-14T16:30:28+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2025/12/2512_cover_v3-768x472.png
 - id: 181
   url: https://news.coderdojo.jp/2025/12/06/dojoletter-vol-91-2025%e5%b9%b410%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.91 2025年10月号
@@ -95,6 +106,7 @@
   url: https://prtimes.jp/main/html/rd/p/000000016.000038935.html
   title: CoderDojo のオープンデータが、デジタル庁が推進する地域の Well-Being 指標のデジタル生活指数に採用
   published_at: '2025-10-24T20:00:07+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/16/38935-16-a1891ea29992308c3059c5bbdc131aed-2894x2170.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 177
   url: https://news.coderdojo.jp/2025/10/04/dojoletter-vol-89-2025%e5%b9%b408%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.89 2025年08月号
@@ -107,6 +119,7 @@
   url: https://prtimes.jp/main/html/rd/p/000000017.000038935.html
   title: 日本各地に 200 以上！全国の CoderDojo 関係者が集まるカンファレンス「DojoCon Japan 2025」が、10月25日 (土曜) に福岡県久留米市で開催
   published_at: '2025-09-02T17:30:01+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/17/38935-17-1d5e6d22c0ab17f0fee8f389340e0c35-1832x1622.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 174
   url: https://news.coderdojo.jp/2025/08/12/dojoletter-vol-87-2025%e5%b9%b406%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.87 2025年06月号
@@ -119,6 +132,7 @@
   url: https://news.coderdojo.jp/2025/07/14/233-laptops-to-coderdojo/
   title: 米国系 IT 企業から CoderDojo へ、233 台のノート PC 寄贈
   published_at: '2025-07-14T14:50:31+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2025/07/250712_cover-2-768x768.jpg
 - id: 171
   url: https://news.coderdojo.jp/2025/07/10/dojoletter-vol-86-2025%e5%b9%b405%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.86 2025年05月号
@@ -127,6 +141,7 @@
   url: https://news.coderdojo.jp/2025/06/10/dojoletter-vol-85-2025%e5%b9%b404%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.85 2025年04月号
   published_at: '2025-06-10T12:30:18+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 169
   url: https://news.coderdojo.jp/2025/05/12/dojoletter-vol-84-2025%e5%b9%b403%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.84 2025年03月号
@@ -139,6 +154,7 @@
   url: https://news.coderdojo.jp/2025/04/04/55-laptops-to-coderdojo/
   title: 米国系 IT 企業から CoderDojo へ、55 台のノート PC 寄贈
   published_at: '2025-04-04T19:00:32+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2025/04/cover_v3-1-768x480.jpg
 - id: 166
   url: https://news.coderdojo.jp/2025/03/10/dojoletter-vol-82-2025%e5%b9%b401%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.82 2025年01月号
@@ -147,6 +163,7 @@
   url: https://news.coderdojo.jp/2025/02/14/coderdojo-de-nyaicecode/
   title: "\U0001F3B2 ダイス×プログラミング『ニャイス！コード』を、CoderDojo に75台寄贈"
   published_at: '2025-02-14T17:24:07+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2025/02/coderdojo-de-nyaicecode-1-768x576.jpg
 - id: 164
   url: https://news.coderdojo.jp/2025/02/10/dojoletter-vol-80-2024%e5%b9%b412%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.80 2024年12月号
@@ -159,14 +176,17 @@
   url: https://news.coderdojo.jp/2025/01/14/dojoletter-vol-79-2024%e5%b9%b411%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.79 2024年11月号
   published_at: '2025-01-14T12:30:45+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 161
   url: https://news.coderdojo.jp/2024/12/25/box-japan-to-coderdojo/
   title: "\U0001F384128台のノート PC 寄贈、Box Japan から CoderDojo へ \U0001F381"
   published_at: '2024-12-25T20:00:40+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2024/12/DSC07469_v5-768x612.jpg
 - id: 160
   url: https://prtimes.jp/main/html/rd/p/000000014.000038935.html
   title: Box Japan からの支援を受け、全国の CoderDojo へ 128 台のノート PC 寄贈
   published_at: '2024-12-25T20:00:31+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/14/38935-14-6fcecfb318b6da99630c32e7ac787ae5-3900x3106.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 159
   url: https://news.coderdojo.jp/2024/12/10/dojoletter-vol-78-2024%e5%b9%b410%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.78 2024年10月号
@@ -183,6 +203,7 @@
   url: https://news.coderdojo.jp/2024/09/10/dojoletter-vol-76-2024%e5%b9%b407%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.76 2024年07月号
   published_at: '2024-09-10T12:30:21+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 155
   url: https://news.coderdojo.jp/2024/08/13/dojoletter-vol-75-2024-06/
   title: DojoLetter Vol.75 2024年06月号
@@ -191,6 +212,7 @@
   url: https://news.coderdojo.jp/2024/07/29/learn-ai-programming-with-scratch-2e/
   title: "『Scratchではじめる機械学習 第2版』寄贈"
   published_at: '2024-07-29T08:43:42+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2024/07/IMG_5261-768x533.jpg
 - id: 153
   url: https://news.coderdojo.jp/2024/07/10/dojoletter-vol-74-2024%e5%b9%b405%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.74 2024年05月号
@@ -199,18 +221,22 @@
   url: https://news.coderdojo.jp/2024/06/10/dojoletter-vol-73-2024%e5%b9%b404%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.73 2024年04月号
   published_at: '2024-06-10T13:00:51+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 151
   url: https://news.coderdojo.jp/2024/05/10/dojoletter-vol-72-2024%e5%b9%b43%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.72 2024年3月号
   published_at: '2024-05-10T12:30:21+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 150
   url: https://news.coderdojo.jp/2024/04/10/dojoletter-vol-71-2024%e5%b9%b42%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.71 2024年2月号
   published_at: '2024-04-10T12:30:41+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 149
   url: https://news.coderdojo.jp/2024/03/29/from-yukai-engineering-to-coderdojo/
   title: ユカイ工学から CoderDojo へ、学んで遊べるブロックキット「ウゴクブロック」を２０台寄贈
   published_at: '2024-03-29T12:52:53+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2024/03/2403_UGOKU_BLOCK-768x576.jpg
 - id: 148
   url: https://news.coderdojo.jp/2024/03/10/dojoletter-vol-70/
   title: DojoLetter Vol.70 2024年1月号
@@ -219,6 +245,7 @@
   url: https://prtimes.jp/main/html/rd/p/000000012.000038935.html
   title: 国際的な非営利活動「CoderDojo」の共同発起人が来日、高田馬場でトークイベント開催
   published_at: '2024-02-29T15:00:02+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/12/38935-12-5e5555f4b012cdb7fb32155df6f02730-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 146
   url: https://news.coderdojo.jp/2024/02/11/dojoletter-vol-69-2023%e5%b9%b412%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.69 2023年12月号
@@ -227,10 +254,12 @@
   url: https://news.coderdojo.jp/2024/01/10/dojoletter-vol-68-2023%e5%b9%b411%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.68 2023年11月号
   published_at: '2024-01-10T12:30:47+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 144
   url: https://news.coderdojo.jp/2023/12/11/dojoletter-vol-67-2023%e5%b9%b410%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.67 2023年10月号
   published_at: '2023-12-11T13:00:16+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 143
   url: https://news.coderdojo.jp/2023/11/10/dojoletter-vol-66-2023%e5%b9%b49%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.66 2023年9月号
@@ -239,18 +268,22 @@
   url: https://news.coderdojo.jp/2023/10/10/dojoletter-vol-65-2023%e5%b9%b408%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.65 2023年08月号
   published_at: '2023-10-10T12:30:30+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 141
   url: https://news.coderdojo.jp/2023/09/11/dojoletter-vol-64-2023%e5%b9%b407%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.64 2023年07月号
   published_at: '2023-09-11T12:30:05+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 140
   url: https://news.coderdojo.jp/2023/08/30/tfabworks-takoratch/
   title: TFabWorks と連携し、全国の CoderDojo を対象とした Scratch 用コントローラー「Takoratch」の無償レンタルプログラムをスタート
   published_at: '2023-08-30T12:10:40+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2023/08/38935-11-7524abc470d7b3e70665566f61f978d7-1143x879-1-768x591.webp
 - id: 139
   url: https://prtimes.jp/main/html/rd/p/000000011.000038935.html
   title: TFabWorks と連携し、全国の CoderDojo を対象とした Scratch 用コントローラー「Takoratch」の無償レンタルプログラムをスタート
   published_at: '2023-08-30T12:10:01+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/11/38935-11-ee91b4b0f5774b16d331a7a2307091e8-1366x342.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 138
   url: https://news.coderdojo.jp/2023/08/10/dojoletter-vol-63-2023%e5%b9%b406%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.63 2023年06月号
@@ -263,30 +296,37 @@
   url: https://prtimes.jp/main/html/rd/p/000000010.000038935.html
   title: 国内の CoderDojo 関係者が集まる「DojoCon Japan 2023 “Be Cool”」、2023年8月27日（日曜）に奈良で開催
   published_at: '2023-06-22T10:00:03+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/10/38935-10-cb686e6da78cffe7368c02ef8f641db7-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 135
   url: https://news.coderdojo.jp/2023/06/19/dojoletter-vol-61-2023%e5%b9%b404%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.61 2023年04月号
   published_at: '2023-06-19T12:30:44+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 134
   url: https://news.coderdojo.jp/2023/05/28/donation-to-coderdojo-community/
   title: "『感電上等! ガジェット分解のススメ HYPER』『ユウと魔法のプログラミング・ノート』『3Dプリンター』寄贈"
   published_at: '2023-05-28T15:27:33+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2023/05/IMG_2360-768x576.jpg
 - id: 133
   url: https://news.coderdojo.jp/2023/05/10/dojoletter-vol-60-2023%e5%b9%b403%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.60 2023年03月号
   published_at: '2023-05-10T12:30:54+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 132
   url: https://news.coderdojo.jp/2023/04/10/dojoletter-vol-59-2023%e5%b9%b42%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.59 2023年2月号
   published_at: '2023-04-10T12:30:14+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 131
   url: https://news.coderdojo.jp/2023/04/06/sponsored-by-prtimes/
   title: PR TIMES が CoderDojo Japan 協賛企業の１社に加わりました
   published_at: '2023-04-06T21:24:15+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2023/04/f10ec8ce0861a57c93e166b270d780c8-768x341.png
 - id: 130
   url: https://news.coderdojo.jp/2023/03/10/dojoletter-vol-58-2023%e5%b9%b41%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.58 2023年1月号
   published_at: '2023-03-10T12:30:04+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 129
   url: https://news.coderdojo.jp/2023/02/10/dojoletter-vol-57-2022%e5%b9%b412%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.57 2022年12月号
@@ -303,6 +343,7 @@
   url: https://news.coderdojo.jp/2023/01/01/partnership-with-mitsue-links/
   title: ミツエーリンクスがパートナー法人として CoderDojo Japan を支援
   published_at: '2023-01-01T11:00:59+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2023/01/fd728641b6d004e84bccb478c92ff16d-768x341.png
 - id: 125
   url: https://coderdojo.jp/podcasts/30
   title: 030 - 1500台の micro:bit 寄贈、後日談 with Micro:bit 教育財団
@@ -315,14 +356,17 @@
   url: https://news.coderdojo.jp/2022/12/03/docker-sponsored-open-source-program/
   title: Docker-Sponsored Open Source プログラムの対象となりました
   published_at: '2022-12-03T15:45:33+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/12/69b7139294735eba827e06e42058e2da-768x341.png
 - id: 122
   url: https://prtimes.jp/main/html/rd/p/000000008.000038935.html
   title: Geolonia の支援を得て、全国の CoderDojo が地図から探せる「DojoMap」を開発
   published_at: '2022-12-01T13:59:22+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/8/38935-8-be882b3f51d93723b7b44dce3dd1f7c5-2874x1480.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 121
   url: https://news.coderdojo.jp/2022/12/01/dojomap-and-geolonia/
   title: Geolonia の支援を得て、地図から探せる「DojoMap」を開発
   published_at: '2022-12-01T09:30:33+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/12/instruction-2-768x395.png
 - id: 120
   url: https://news.coderdojo.jp/2022/11/10/dojoletter-vol-54-2022%e5%b9%b409%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.54 2022年09月号
@@ -347,10 +391,12 @@
   url: https://news.coderdojo.jp/2022/07/22/play-and-learn-machine-learning-with-scratch/
   title: 書籍『Scratchであそぶ機械学習』が５冊寄贈されました
   published_at: '2022-07-22T21:58:39+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/07/IMG_0072_v2-768x926.jpg
 - id: 114
   url: https://news.coderdojo.jp/2022/07/12/donation-from-box-to-coderdojo/
   title: 15台の MacBook Air 寄贈、Box Japan から CoderDojo へ
   published_at: '2022-07-12T16:00:21+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/07/Box_MBAs-1-768x492.jpg
 - id: 113
   url: https://news.coderdojo.jp/2022/07/12/dojoletter-vol-50-2022%e5%b9%b405%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.50 2022年05月号
@@ -363,6 +409,7 @@
   url: https://news.coderdojo.jp/2022/05/31/partnership-with-minecraftcup/
   title: Minecraftカップ全国大会と連携し、CoderDojo向け教育版マインクラフトのライセンス貸し出しプログラムを開始
   published_at: '2022-05-31T17:50:18+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/05/d7bcc767b835a220f03c6b4d8f0c67b7-768x341.png
 - id: 110
   url: https://coderdojo.jp/podcasts/27
   title: 027 - DojoCon Japan 2021 ふりかえり
@@ -371,10 +418,12 @@
   url: https://news.coderdojo.jp/2022/05/16/1500-microbits-to-coderdojo/
   title: ポケットサイズの教育用コンピューター「micro:bit」、CoderDojo に 1500 台寄贈
   published_at: '2022-05-16T17:00:18+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/05/4af845a4cd9b0c02721a8226c08d20cd-768x576.jpg
 - id: 108
   url: https://prtimes.jp/main/html/rd/p/000000007.000038935.html
   title: ポケットサイズの教育用コンピューター「micro:bit」、CoderDojo に 1500 台寄贈
   published_at: '2022-05-16T17:00:03+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/7/38935-7-e4e33fcf5135977cd10240453909b2ff-1800x800.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 107
   url: https://news.coderdojo.jp/2022/05/10/dojoletter-vol-48-2022%e5%b9%b43%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.48 2022年3月号
@@ -383,6 +432,7 @@
   url: https://news.coderdojo.jp/2022/05/04/people-powered/
   title: "『遠くへ行きたければ、みんなで行け』が寄贈されました"
   published_at: '2022-05-04T12:20:07+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/05/IMG_9920-768x1024.jpg
 - id: 105
   url: https://news.coderdojo.jp/2022/04/10/dojoletter-vol-47-2022%e5%b9%b42%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.47 2022年2月号
@@ -391,10 +441,12 @@
   url: https://prtimes.jp/main/html/rd/p/000000005.000038935.html
   title: 発売3周年のロボットトイ「toio」、CoderDojo 向けレンタルプログラム開始
   published_at: '2022-03-18T10:00:20+09:00'
+  image_url: https://prcdn.freetls.fastly.net/release_image/38935/5/38935-5-49b68c8e2afcf5b61813873277d71a21-1808x876.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260
 - id: 103
   url: https://news.coderdojo.jp/2022/03/17/toio-sony-interactive-entertainment/
   title: 発売3周年をむかえるロボットトイ「toio」の CoderDojo 向けレンタルプログラム開始
   published_at: '2022-03-17T18:10:01+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2022/03/toio_acc-768x512.jpg
 - id: 102
   url: https://news.coderdojo.jp/2022/03/10/dojoletter-vol-46-2022%e5%b9%b41%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.46 2022年1月号
@@ -403,18 +455,22 @@
   url: https://news.coderdojo.jp/2022/02/10/dojoletter-vol-45/
   title: DojoLetter Vol.45 2021年12月号
   published_at: '2022-02-10T12:30:19+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 100
   url: https://news.coderdojo.jp/2022/01/11/dojoletter-vol-44/
   title: DojoLetter Vol.44 2021年11月号
   published_at: '2022-01-11T12:30:12+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 99
   url: https://news.coderdojo.jp/2021/12/27/diver-learnings-for-coderdojo/
   title: RubyやPython、機械学習などが学べる「DIVER Learnings」が全国の CoderDojo で利用可能に
   published_at: '2021-12-27T11:00:01+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/12/diver-1-768x433.png
 - id: 98
   url: https://news.coderdojo.jp/2021/12/10/dojoletter-vol-43/
   title: DojoLetter Vol.43 2021年10月号
   published_at: '2021-12-10T12:30:37+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 97
   url: https://coderdojo.jp/podcasts/26
   title: 026 - CoderDojo Japan 公開定例会
@@ -443,18 +499,22 @@
   url: https://news.coderdojo.jp/2021/08/25/art-and-science-with-scratch/
   title: Scratchで楽しく学ぶアート&#038;サイエンスが寄贈されました
   published_at: '2021-08-25T21:10:59+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/08/scratch_art-and-science.jpg
 - id: 90
   url: https://news.coderdojo.jp/2021/08/10/dojoletter-vol-39/
   title: DojoLetter Vol.39 2021年06月号
   published_at: '2021-08-10T12:30:52+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 89
   url: https://news.coderdojo.jp/2021/08/01/pokemon-workshop-at-school/
   title: 出張ポケモンワークショップ事例の公開 @ 大津ヶ丘第一小学校
   published_at: '2021-08-01T00:00:31+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/08/df857c958ca2bf12538a722444e682c5-2-768x432.jpg
 - id: 88
   url: https://news.coderdojo.jp/2021/07/29/robot-programming-kits-from-jci/
   title: 日本青年会議所から CoderDojo へ、20台のロボットプログラミングキット寄贈
   published_at: '2021-07-29T15:49:16+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/07/8133a9dc3e8b575c58c303a652a839a9-768x512.jpg
 - id: 87
   url: https://news.coderdojo.jp/2021/07/12/dojoletter-vol-38-2021%e5%b9%b405%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.38 2021年05月号
@@ -463,34 +523,42 @@
   url: https://news.coderdojo.jp/2021/06/30/1080-presents-from-google-to-coderdojo/
   title: 全国の CoderDojo へ、Google より Scratch 書籍と AI プログラミング冊子を 1080 部寄贈
   published_at: '2021-06-30T17:34:10+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/06/Scratch_books_from_Google-768x576.png
 - id: 85
   url: https://news.coderdojo.jp/2021/06/10/dojoletter-vol-37/
   title: DojoLetter Vol.37 2021年4月号
   published_at: '2021-06-10T12:30:33+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 84
   url: https://news.coderdojo.jp/2021/06/10/girls-initiative-for-coderdojo-in-2021/
   title: Google の支援を受け、Girls Initiative for CoderDojo を2021年も開催
   published_at: '2021-06-10T08:30:03+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/06/programming-starter-kit-2021-768x324.jpg
 - id: 83
   url: https://news.coderdojo.jp/2021/05/10/dojoletter-vol-36/
   title: DojoLetter Vol.36 2021年3月号
   published_at: '2021-05-10T12:30:31+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 82
   url: https://news.coderdojo.jp/2021/04/28/dobot-rental-program/
   title: GRIPS、プログラミング学習に最適な教育用ロボットアーム・Dobot Magician LiteをCoderDojo向けに提供
   published_at: '2021-04-28T15:00:24+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/04/pd10.jpg
 - id: 81
   url: https://news.coderdojo.jp/2021/04/23/programming-with-pokemon/
   title: プログラミングでポケモンを動かすワークショップが、全国のCoderDojoで実施可能に。
   published_at: '2021-04-23T14:00:28+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/04/Pokemon_WS_logo_RGB-768x670.jpg
 - id: 80
   url: https://prtimes.jp/main/html/rd/p/000000003.000038935.html
   title: プログラミングでポケモンを動かすワークショップが、全国のCoderDojoで実施可能に。
   published_at: '2021-04-23T14:00:05+09:00'
+  image_url: https://prtimes.jp/i/38935/3/resize/d38935-3-580410-0.jpg
 - id: 79
   url: https://news.coderdojo.jp/2021/04/12/dojoletter-vol-35/
   title: DojoLetter Vol.35 2021年2月号
   published_at: '2021-04-12T12:00:13+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 78
   url: https://coderdojo.jp/podcasts/23
   title: 023 - みん経ネットワークと CoderDojo
@@ -499,10 +567,12 @@
   url: https://news.coderdojo.jp/2021/03/10/dojoletter-vol-34/
   title: DojoLetter Vol.34 2021年1月号
   published_at: '2021-03-10T12:00:21+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2021/02/unnamed-768x246.png
 - id: 76
   url: https://news.coderdojo.jp/2021/02/10/dojoletter-vol-33/
   title: DojoLetter Vol.33 2020年12月号
   published_at: '2021-02-10T12:00:28+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 75
   url: https://news.coderdojo.jp/2021/01/10/dojoletter-vol-32/
   title: DojoLetter Vol.32 2020年11月号
@@ -523,10 +593,12 @@
   url: https://news.coderdojo.jp/2020/11/26/tfabworks-microbit-rental-program/
   title: TFabWorks、micro:bit と周辺機器の無償レンタルプログラムを全国の CoderDojo 向けに提供
   published_at: '2020-11-26T14:00:29+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/11/TFabWorks_CDJ_cover-768x402.png
 - id: 70
   url: https://prtimes.jp/main/html/rd/p/000000002.000038935.html
   title: TFabWorksと連携し、micro:bitなどの無償レンタルプログラムを全国のCoderDojo向けに提供
   published_at: '2020-11-26T14:00:06+09:00'
+  image_url: https://prtimes.jp/i/38935/2/resize/d38935-2-371353-0.png
 - id: 69
   url: https://news.coderdojo.jp/2020/11/10/dojoletter-vol-30/
   title: DojoLetter Vol.30 2020年9月号
@@ -551,6 +623,7 @@
   url: https://news.coderdojo.jp/2020/08/07/additional-sessions-for-coderdojo/
   title: 追加募集！Girls Initiative for CoderDojo キャンペーンの Mind the Gap セッション追加実施
   published_at: '2020-08-07T14:57:57+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/08/thanks-for-200-plus-applications-768x298.jpg
 - id: 63
   url: https://coderdojo.jp/podcasts/19
   title: '019 - CoderDojo Japan 理事の日常'
@@ -559,6 +632,7 @@
   url: https://news.coderdojo.jp/2020/07/31/tokyo-volunteer-portal-with-coderdojo/
   title: 東京都が運営するボランティアポータルで CoderDojo の事例が選出
   published_at: '2020-07-31T14:30:49+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/07/6d72056bc41d7f6de58622d01751e456-768x446.png
 - id: 61
   url: https://coderdojo.jp/podcasts/18
   title: '018 - ゲームと機械学習と Scratch 本'
@@ -567,10 +641,12 @@
   url: https://news.coderdojo.jp/2020/07/19/scratch-books-for-coderdojo/
   title: ゲームや機械学習の Scratch 書籍、全国の CoderDojo 向けに寄贈
   published_at: '2020-07-19T16:10:07+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/07/DojoCast_018_Thanks_for_donating_Scratch_Books-768x432.jpg
 - id: 59
   url: https://news.coderdojo.jp/2020/07/13/girls-initiative-for-coderdojo/
   title: Google の支援を受け、スイッチエデュケーションと共同で Girls Initiative for CoderDojo キャンペーンを開始
   published_at: '2020-07-13T14:00:56+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/07/SwitchEdu_CDJ-1-768x226.png
 - id: 58
   url: https://news.coderdojo.jp/2020/07/10/dojoletter-vol-26/
   title: DojoLetter Vol.26 2020年5月号
@@ -579,18 +655,22 @@
   url: https://news.coderdojo.jp/2020/07/03/from-yukai-engineering-to-young-people/
   title: ユカイ工学から CoderDojo へ、ロボットキット２０台寄贈
   published_at: '2020-07-03T15:18:01+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/07/IMG_7483-768x576.jpg
 - id: 56
   url: https://news.coderdojo.jp/2020/06/10/dojoletter-vol-25/
   title: DojoLetter Vol.25 2020年4月号
   published_at: '2020-06-10T12:00:37+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 55
   url: https://news.coderdojo.jp/2020/05/18/support-online-sessions/
   title: CoderDojo オンライン開催の支援について
   published_at: '2020-05-18T12:05:49+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/05/coderdojo-thumbnails.002-768x432.jpeg
 - id: 54
   url: https://news.coderdojo.jp/2020/05/11/dojoletter-vol-24/
   title: DojoLetter Vol.24 2020年3月号
   published_at: '2020-05-11T12:00:50+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 53
   url: https://news.coderdojo.jp/2020/04/10/dojoletter-vol-23/
   title: DojoLetter Vol.23 2020年2月号
@@ -599,10 +679,12 @@
   url: https://news.coderdojo.jp/2020/04/06/hackforplay-for-team/
   title: HackforPlay の法人向け新サービス、全国の CoderDojo 向けに無償提供
   published_at: '2020-04-06T12:00:38+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/04/hackforplay-for-team-768x342.jpg
 - id: 51
   url: https://news.coderdojo.jp/2020/03/25/200-servers-provided-by-sakura-internet/
   title: さくらインターネット、子ども向けプログラミング道場『CoderDojo』にサーバー100台を追加支援 ～さくらのクラウド計200台を無料提供～
   published_at: '2020-03-25T11:00:07+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2020/03/3454d81f7b1994ec79b3969439ad9005-1-768x512.jpg
 - id: 50
   url: https://news.coderdojo.jp/2020/03/10/dojoletter-vol-21/
   title: DojoLetter Vol.21 2020年1月号
@@ -627,6 +709,7 @@
   url: https://news.coderdojo.jp/2019/12/21/wro-japan-and-coderdojo-japan/
   title: ロボコンの WRO Japan と提携し、全国の CoderDojo へロボットキットを提供
   published_at: '2019-12-21T08:21:42+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/12/WRO_CDJ-768x181.png
 - id: 44
   url: https://news.coderdojo.jp/2019/12/10/dojoletter-vol-19/
   title: DojoLetter Vol.19 2019年10月号
@@ -639,22 +722,27 @@
   url: https://news.coderdojo.jp/2019/11/13/google-and-coderdojo-join-forces-in-japan/
   title: Google が CoderDojo Japan のパートナー法人に
   published_at: '2019-11-13T19:50:02+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/11/CDJ_Partners_201911-768x416.jpg
 - id: 41
   url: https://news.coderdojo.jp/2019/11/10/dojoletter-vol-18/
   title: DojoLetter Vol.18 2019年09月号
   published_at: '2019-11-10T00:00:39+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 40
   url: https://news.coderdojo.jp/2019/10/10/dojoletter-vol-17-2019%e5%b9%b408%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.17 2019年08月号
   published_at: '2019-10-10T12:00:38+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 39
   url: https://news.coderdojo.jp/2019/09/10/dojoletter-vol-16/
   title: DojoLetter Vol.16 2019年07月号
   published_at: '2019-09-10T12:00:37+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 38
   url: https://news.coderdojo.jp/2019/08/29/github-for-nonprofit/
   title: GitHub for Nonprofit プログラムの対象になりました
   published_at: '2019-08-29T14:07:33+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/08/github-for-nonprofit-2-768x355.png
 - id: 37
   url: https://coderdojo.jp/podcasts/14
   title: 014 - [PR] 深センに来てみたよ! @ Makeblock
@@ -663,18 +751,22 @@
   url: https://news.coderdojo.jp/2019/08/05/dojoletter-vol-15-2019%e5%b9%b46%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.15 2019年6月号
   published_at: '2019-08-05T22:59:10+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 35
   url: https://news.coderdojo.jp/2019/07/30/play-and-learn-with-programming-contest/
   title: プログラミング問題を解いて学ぶ TOPSIC、全国の CoderDojo へ無償提供
   published_at: '2019-07-30T15:30:06+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/07/TOPSIC_CoderDojo-768x543.jpg
 - id: 34
   url: https://news.coderdojo.jp/2019/07/10/dojoletter-vol-14/
   title: DojoLetter Vol.14 2019年5月号
   published_at: '2019-07-10T12:00:16+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 33
   url: https://news.coderdojo.jp/2019/06/10/dojoletter-vol-13/
   title: DojoLetter Vol.13 2019年4月号
   published_at: '2019-06-10T13:00:41+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 32
   url: https://coderdojo.jp/podcasts/13
   title: 013 - CoderDojo × Scratch 本の執筆秘話
@@ -687,10 +779,12 @@
   url: https://news.coderdojo.jp/2019/05/15/dojoletter-vol-12/
   title: DojoLetter Vol.12 2019年3月号
   published_at: '2019-05-15T12:00:27+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 29
   url: https://news.coderdojo.jp/2019/05/10/makeblock-halocode-and-coderdojo-japan/
   title: MakeblockからCoderDojoへ、新製品のWi-Fi付きシングルボードを200台提供
   published_at: '2019-05-10T10:00:43+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/05/Makeblock_HaloCode-768x394.png
 - id: 28
   url: https://news.coderdojo.jp/2019/04/10/dojoletter-vol-11-2019%e5%b9%b42%e6%9c%88%e5%8f%b7/
   title: DojoLetter Vol.11 2019年2月号
@@ -707,14 +801,17 @@
   url: https://news.coderdojo.jp/2019/03/03/google-for-nonprofits-via-techsoup-japan/
   title: TechSoup Japan の協力により、Google for Nonprofits に採択されました
   published_at: '2019-03-03T12:07:34+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/03/0ef1a34333e05bd215b14972f9a63225-768x256.png
 - id: 24
   url: https://news.coderdojo.jp/2019/02/10/dojoletter-vol-9/
   title: DojoLetter Vol.9 2018年12月号
   published_at: '2019-02-10T10:00:16+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 23
   url: https://news.coderdojo.jp/2019/02/04/from-minnnanocode-to-coderdojo-japan/
   title: CoderDojo Japanとみんなのコード、 プログラミング教育に関するパートナーシップを締結〜全国165ヶ所の「CoderDojo」を対象としたオンラインコミュニティの共同運営、各種ミートアップを共同で開催〜
   published_at: '2019-02-04T13:00:36+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2019/02/image1-768x320.png
 - id: 22
   url: https://news.coderdojo.jp/2019/01/10/dojoletter-vol-8/
   title: DojoLetter Vol.8 2018年11月号
@@ -723,6 +820,7 @@
   url: https://news.coderdojo.jp/2019/01/07/dojoletter-vol-7/
   title: DojoLetter Vol.7 2018年10月号
   published_at: '2019-01-07T22:04:32+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/12/logo_japan_976-768x246.png
 - id: 20
   url: https://coderdojo.jp/podcasts/10
   title: 010 - [EN] Programming is Beyond a Job For Me
@@ -731,6 +829,7 @@
   url: https://news.coderdojo.jp/2018/11/28/from-cygames-to-all-dojos-in-japan/
   title: 株式会社Cygamesとパートナーシップを締結、全国160ヶ所の道場を対象にPCを寄贈
   published_at: '2018-11-28T13:00:39+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/11/Cygames_Photos-768x768.jpg
 - id: 18
   url: https://news.coderdojo.jp/2018/11/12/dojoletter-vol-6/
   title: DojoLetter Vol.6 2018年9月号
@@ -739,18 +838,22 @@
   url: https://news.coderdojo.jp/2018/10/29/%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%9f%e3%83%b3%e3%82%b0%e5%ad%a6%e7%bf%92%e3%81%aeprogate%e3%80%81%e5%85%a8%e5%9b%bd%e3%81%aecoderdojo%e3%81%b8%e6%b3%95%e4%ba%ba%e3%83%97%e3%83%a9%e3%83%b3/
   title: プログラミング学習のProgate、全国のCoderDojoへ法人プランの無料提供開始
   published_at: '2018-10-29T11:00:41+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/10/Progate_CDJ-2-768x577.png
 - id: 16
   url: https://news.coderdojo.jp/2018/10/12/press-support-facebook-coupon/
   title: フェイスブックジャパンがCoderDojoのコミュニティ運営をサポート
   published_at: '2018-10-12T12:00:21+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/09/c478b1a6dedb96603a486610161ab963-768x644.png
 - id: 15
   url: https://news.coderdojo.jp/2018/10/10/dojoletter-vol-5/
   title: DojoLetter Vol.5 2018年8月号
   published_at: '2018-10-10T12:00:25+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/10/58074a7c-8c6e-49fc-bb4c-8d4b78cf5889-768x512.jpg
 - id: 14
   url: https://news.coderdojo.jp/2018/09/20/dojoletter-vol-4/
   title: DojoLetter Vol.4 2018年7月号
   published_at: '2018-09-20T17:00:37+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/08/james-768x512.jpg
 - id: 13
   url: https://news.coderdojo.jp/2018/08/11/dojoletter-vol-3/
   title: DojoLetter Vol.3 2018年6月号
@@ -759,6 +862,7 @@
   url: https://news.coderdojo.jp/2018/07/10/dojoletter-vol-2/
   title: DojoLetter Vol.2 2018年5月号
   published_at: '2018-07-10T20:17:27+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/07/DeIlURjXkAA1l0p-768x512.jpg
 - id: 11
   url: https://news.coderdojo.jp/2018/06/05/dojoletter-vol-1/
   title: DojoLetter Vol.1 2018年4月号
@@ -767,6 +871,7 @@
   url: https://news.coderdojo.jp/2018/03/06/start-newsletter/
   title: CoderDojo Japan ニュースレター（DojoLetter）始めます！
   published_at: '2018-03-06T17:00:36+09:00'
+  image_url: https://news.coderdojo.jp/wp-content/uploads/2018/03/DojoLetter-2-768x427.png
 - id: 9
   url: https://coderdojo.jp/podcasts/9
   title: '009 - 広島の CoderDojo コミュニティ'

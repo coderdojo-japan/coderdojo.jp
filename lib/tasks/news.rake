@@ -1,6 +1,7 @@
 require 'rss'
 require 'net/http'
 require 'json'
+require 'cgi'
 
 TEST_NEWS_FEED = Rails.root.join('spec', 'fixtures', 'sample_news.rss').freeze
 DOJO_NEWS_FEED = 'https://news.coderdojo.jp/feed/'.freeze
@@ -22,7 +23,7 @@ def fetch_dojo_news_posts(api_endpoint)
 
   loop.with_index(1) do |_, page|
     uri = URI(api_endpoint)
-    uri.query = URI.encode_www_form(page: page, per_page: 100, status: 'publish')
+    uri.query = URI.encode_www_form(page: page, per_page: 100, status: 'publish', _embed: 'wp:featuredmedia')
 
     response = Net::HTTP.get_response(uri)
     # 失敗を空として扱うと、YAML の上書きとデプロイ時の news:upsert で DB から記事が消えるので止める
@@ -34,7 +35,8 @@ def fetch_dojo_news_posts(api_endpoint)
       items << {
         'url'          => post['link'],
         'title'        => post['title']['rendered'],
-        'published_at' => Time.parse(post['date_gmt'] + ' UTC').in_time_zone('Asia/Tokyo').iso8601
+        'published_at' => Time.parse(post['date_gmt'] + ' UTC').in_time_zone('Asia/Tokyo').iso8601,
+        'image_url'    => featured_image_url(post)
       }
     end
 
@@ -48,6 +50,24 @@ def fetch_dojo_news_posts(api_endpoint)
   raise 'WordPress API から取得した記事が 0 件です' if items.empty?
 
   items
+end
+
+# 一覧のカードに出すアイキャッチ画像（中くらいの大きさ。無ければ原寸。アイキャッチが無い記事は nil）
+def featured_image_url(post)
+  media = post.dig('_embedded', 'wp:featuredmedia', 0) or return nil
+  media.dig('media_details', 'sizes', 'medium_large', 'source_url') || media['source_url']
+end
+
+# 記事のページの og:image を返す。取れない時は記事の取り込みを止めず nil を返す（画像が無くてもカードは出せる）
+def fetch_og_image(url)
+  response = Net::HTTP.get_response(URI(url))
+  unless response.is_a?(Net::HTTPSuccess)
+    TASK_LOGGER.warn("⚠️ og:image を取れません（#{response.code}）: #{url}")
+    return nil
+  end
+
+  content = response.body[/<meta property="og:image" content="([^"]+)"/, 1]
+  content && CGI.unescapeHTML(content)
 end
 
 # PR TIMES RSS フィードからすべてのプレスリリースを取得するメソッド
@@ -65,7 +85,8 @@ def fetch_prtimes_posts(rss_feed_url)
     {
       'url'          => item.link,
       'title'        => item.title,
-      'published_at' => published_at
+      'published_at' => published_at,
+      'image_url'    => fetch_og_image(item.link)
     }
   end
 end
@@ -146,8 +167,9 @@ namespace :news do
           'id'           => item['id'],
           'url'          => item['url'],
           'title'        => item['title'],
-          'published_at' => item['published_at']
-        }
+          'published_at' => item['published_at'],
+          'image_url'    => item['image_url']
+        }.compact
       end.to_yaml(line_width: -1))
     end
 
@@ -182,7 +204,8 @@ namespace :news do
         news.assign_attributes(
           url:          item['url'],
           title:        item['title'],
-          published_at: item['published_at']
+          published_at: item['published_at'],
+          image_url:    item['image_url']
         )
 
         is_new_record = news.new_record?

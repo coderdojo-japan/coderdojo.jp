@@ -1,6 +1,34 @@
 require 'rails_helper'
 
 RSpec.describe News, type: :model do
+  describe '#card_image（一覧のカードの画像）' do
+    it 'image_url があれば、それを返す' do
+      expect(build(:news, image_url: 'https://news.coderdojo.jp/a.png').card_image).to eq 'https://news.coderdojo.jp/a.png'
+    end
+
+    it 'ポッドキャストの回は、その回の一覧用の画像を返す' do
+      news = build(:news, url: 'https://coderdojo.jp/podcasts/36', image_url: nil)
+      allow(File).to receive(:exist?).and_call_original
+      allow(File).to receive(:exist?).with('public/podcasts/thumbs/36.webp') { true }
+
+      expect(news.card_image).to eq '/podcasts/thumbs/36.webp'
+    end
+
+    it 'どちらも無ければ nil' do
+      expect(build(:news, image_url: nil).card_image).to be_nil
+    end
+  end
+
+  describe '#card_placeholder（画像の無いカードに出す文字）' do
+    it 'DojoLetter は号数を出す' do
+      expect(build(:news, title: 'DojoLetter Vol.102 2026年09月号').card_placeholder).to eq 'DojoLetter Vol.102'
+    end
+
+    it 'ほかは日付を出す' do
+      expect(build(:news, title: 'お知らせ', published_at: Time.zone.parse('2026-12-01 10:00')).card_placeholder).to eq '12/01'
+    end
+  end
+
   describe 'バリデーション' do
     let(:news) { build(:news) }
 
@@ -120,7 +148,7 @@ RSpec.describe News, type: :model do
     it 'その他のURLはそのまま返す' do
       news = build(:news, url: 'https://news.coderdojo.jp/2025/12/06/dojoletter')
       expect(news.link_url).to eq 'https://news.coderdojo.jp/2025/12/06/dojoletter'
-      
+
       news2 = build(:news, url: 'https://prtimes.jp/main/html/rd/p/000000001.000038935.html')
       expect(news2.link_url).to eq 'https://prtimes.jp/main/html/rd/p/000000001.000038935.html'
     end
