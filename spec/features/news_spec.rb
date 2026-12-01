@@ -27,4 +27,15 @@ RSpec.feature "NewsSection", type: :feature do
       expect(page).not_to have_content('記事 5')
     end
   end
+
+  # 定期の号は /news にだけ並べる（トップには、購読の案内が別にある）
+  scenario "定期の号はトップに並べず、/news に並べる" do
+    create(:news, title: 'DojoLetter Vol.999 2099年01月号', published_at: Time.current)
+
+    visit root_path
+    within('section#news .card-grid') { expect(page).not_to have_content('Vol.999') }
+
+    visit news_index_path
+    expect(page).to have_content('Vol.999')
+  end
 end
