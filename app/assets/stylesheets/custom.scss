@@ -968,16 +968,16 @@ body>footer a:hover {
   text-decoration: none;
   transition: all .1s;
   width: 100%;
+  // 押した後も白い文字のままにする（Bootstrap の a:focus の濃い青の文字が、青い背景に乗らないように）
+  &:visited, &:focus, &:active {
+    text-decoration: none;
+    color: #fff;
+  }
+  // :focus と詳細度が同じなので後に置き、押した後に乗せた時も白い背景に青い文字にする
   &:hover {
     text-decoration: none;
     background: #f7f7f7;
     color: #2275CA;
-  }
-  &:visited, &:focus, &:active{
-    // TODO: クリック後のテキスト色のみを白色にしたい
-    //background: #2275CA;
-    text-decoration: none;
-    font-color: #fff;
   }
 }
 
