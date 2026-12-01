@@ -8,8 +8,8 @@ SecureHeaders::Configuration.default do |config|
   # 違反は CspReportsController がログに残す。強制の前に同じ方針を Report-Only で動かし、
   # 残った報告が jQuery 1.12.4 の機能判定（IE でだけ結果が変わる onfocusin 属性）だけなのを確かめた。
   # 1 ファイルだけ読む配信元はそのファイルだけを許す。jsDelivr は誰でもパッケージを置けるので、ホストごとには許さない。
-  # Facebook・X・はてな・Google は、そこから別の JS も読むのでホストを許す。www.googletagmanager.com の gtag/js は、
-  # このアプリからは直接読まないが、本番では analytics.js を読んだ後にどのページでも読まれている。
+  # Facebook・X・はてな・Google は、そこから別の JS も読むのでホストを許す。アクセス解析は www.googletagmanager.com の
+  # gtag/js（GA4）を layout.js から直接読む（Universal Analytics の analytics.js は読まない）。
   # www.googletagmanager.com と apis.google.com はホストごと許すので、JSONP などで迂回に使われうる。絞るのは別の課題とする。
   # Wufoo の form.js は static.wufoo.com へ転送される（CSP は転送先のホストも照らす）。
   # 検索の DocSearch は eval を使わない v3 にしたので、'unsafe-eval' も許さない（v4 以降は eval の機能判定で報告が出る）
@@ -22,7 +22,6 @@ SecureHeaders::Configuration.default do |config|
                     https://cdn.jsdelivr.net/npm/@twemoji/api@17.0.3/dist/twemoji.min.js
                     https://cdn.jsdelivr.net/npm/@docsearch/js@3.9.0/dist/umd/index.js
                     https://www.googletagmanager.com
-                    https://www.google-analytics.com/analytics.js
                     https://connect.facebook.net
                     https://platform.twitter.com
                     https://b.st-hatena.com
