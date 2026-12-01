@@ -6,6 +6,15 @@ class News < ApplicationRecord
   URL_NEWS     = %r{news\.coderdojo\.jp}.freeze
   ROOT_DOMAIN  = 'https://coderdojo.jp'.freeze
 
+  # 一覧のカードの画像を手元から配る置き場（rails news:thumbnails で作る）。
+  # 画像の取り込み元のサーバーに、ページを開くたびに読みに行かないようにする
+  THUMBS_DIR   = 'public/news/thumbs'.freeze
+
+  # 画像の URL ごとに決まる、手元の画像のパス（記事の id は付け直されることがあるので URL から作る）
+  def self.thumbnail_path(image_url)
+    "#{THUMBS_DIR}/#{Digest::SHA256.hexdigest(image_url)[0, 16]}.webp"
+  end
+
   scope :recent, -> { order(published_at: :desc) }
 
   validates :title,        presence: true
@@ -33,7 +42,10 @@ class News < ApplicationRecord
 
   # 一覧のカードの画像。取り込みで得た画像が無く、ポッドキャストの回なら、その回の一覧用の画像を使う
   def card_image
-    return image_url if image_url.present?
+    if image_url.present?
+      thumb = News.thumbnail_path(image_url)
+      return File.exist?(thumb) ? thumb.delete_prefix('public') : image_url
+    end
 
     episode_id = url[%r{/podcasts/(\d+)\z}, 1]
     Podcast.new(id: episode_id.to_i).thumbnail if episode_id

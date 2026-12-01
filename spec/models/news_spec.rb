@@ -6,6 +6,16 @@ RSpec.describe News, type: :model do
       expect(build(:news, image_url: 'https://news.coderdojo.jp/a.png').card_image).to eq 'https://news.coderdojo.jp/a.png'
     end
 
+    it 'image_url を手元に落とした画像（rails news:thumbnails）があれば、そちらを返す' do
+      news  = build(:news, image_url: 'https://news.coderdojo.jp/a.png')
+      thumb = News.thumbnail_path('https://news.coderdojo.jp/a.png')
+      allow(File).to receive(:exist?).and_call_original
+      allow(File).to receive(:exist?).with(thumb) { true }
+
+      expect(thumb).to match %r{\Apublic/news/thumbs/\h{16}\.webp\z}
+      expect(news.card_image).to eq thumb.delete_prefix('public')
+    end
+
     it 'ポッドキャストの回は、その回の一覧用の画像を返す' do
       news = build(:news, url: 'https://coderdojo.jp/podcasts/36', image_url: nil)
       allow(File).to receive(:exist?).and_call_original
