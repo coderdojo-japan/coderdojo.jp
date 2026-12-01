@@ -1150,8 +1150,10 @@ section {
   margin: 0 auto;
   text-align: left;
 
+  // スマホは 1 列にする（表紙の中の題字が読める大きさにする）
   @media (max-width: 767px) {
-    gap: 28px 14px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
   }
 }
 .card-grid-article {
