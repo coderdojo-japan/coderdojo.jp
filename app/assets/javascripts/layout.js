@@ -84,20 +84,18 @@ document.addEventListener('DOMContentLoaded', function() {
   }(document, 'script', 'facebook-jssdk'));
 });
 
-// Google Analytics
-document.addEventListener('DOMContentLoaded', function() {
-  (function(i,s,o,g,r,a,m){
-    i['GoogleAnalyticsObject']=r;
-    i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)
-    },
-    i[r].l=1*new Date();
-    a=s.createElement(o), m=s.getElementsByTagName(o)[0];
-    a.async=1; a.src=g; m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+// Google アナリティクス（GA4）。gtag.js を直接読む（Google の案内のコードと同じ中身を、インラインの JS を使わずに書いた）。
+// 以前は Universal Analytics の analytics.js を読み、そこから同じ GA4 の gtag.js が読まれていた
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('js', new Date());
+gtag('config', 'G-X2Q1GG9PYT');
 
-  ga('create', 'UA-62337761-1', 'auto');
-  ga('send',   'pageview');
+document.addEventListener('DOMContentLoaded', function() {
+  var script   = document.createElement('script');
+  script.async = true;
+  script.src   = 'https://www.googletagmanager.com/gtag/js?id=G-X2Q1GG9PYT';
+  document.head.appendChild(script);
 });
 
 // 送信ボタンの二重押しを防ぐ。f.submit が付ける data-disable-with の文言に替えて押せなくする
