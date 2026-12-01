@@ -242,4 +242,28 @@ namespace :news do
     TASK_LOGGER.info "==== END news:upsert ===="
     TASK_LOGGER.info ""
   end
+
+  desc "一覧のカード用に、#{NEWS_YAML_PATH} の画像を落として幅 640px の webp（public/news/thumbs/）を作る（要 ImageMagick。作った後に tinify で縮めてコミットする）"
+  task thumbnails: :environment do
+    FileUtils.mkdir_p(News::THUMBS_DIR)
+    image_urls = YAML.safe_load_file(NEWS_YAML_PATH).filter_map { it['image_url'] }.uniq
+
+    image_urls.each do |image_url|
+      out = News.thumbnail_path(image_url)
+      next if File.exist?(out)
+
+      response = Net::HTTP.get_response(URI(image_url))
+      unless response.is_a?(Net::HTTPSuccess)
+        TASK_LOGGER.warn("⚠️ 画像を取れません（#{response.code}）: #{image_url}")
+        next
+      end
+
+      Tempfile.create('news-image', binmode: true) do |file|
+        file.write(response.body)
+        file.close
+        system('magick', file.path, '-resize', '640x>', '-strip', '-quality', '80', out, exception: true)
+      end
+      TASK_LOGGER.info("🖼️ #{image_url} -> #{out}")
+    end
+  end
 end
