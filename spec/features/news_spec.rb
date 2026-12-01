@@ -13,4 +13,18 @@ RSpec.feature "NewsSection", type: :feature do
       expect(page).to have_selector("a[target='_blank']")
     end
   end
+
+  # /news と同じカードで、新しい順に 6 件だけ並べる（続きは「過去の記事を読む」から）
+  scenario "新しい 6 件を、/news と同じカードで並べる" do
+    6.times { |i| create(:news, title: "記事 #{i}", published_at: (i + 2).days.ago) }
+
+    visit root_path
+
+    within 'section#news .card-grid' do
+      expect(page).to have_selector('.card-grid-item', count: 6)
+      expect(page).to have_content(news_item.title)
+      expect(page).to have_content('記事 4')
+      expect(page).not_to have_content('記事 5')
+    end
+  end
 end
