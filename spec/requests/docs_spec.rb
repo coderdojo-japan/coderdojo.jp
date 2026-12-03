@@ -83,5 +83,13 @@ RSpec.describe 'Docs', type: :request do
       # 送信後に iframe の先頭へ戻す（app/assets/javascripts/pages.js）。属性が無いと送信後に画面が真っ白に見える
       it('marks the form to return to its top after submit') { expect(response.body).to match(/<iframe id="google-form"[^>]* data-return-on-reload/) }
     end
+
+    # 理事応募フォーム（アーカイブ）も、送信後に先頭へ戻す。scrolling="no" だとスマホ幅で送信ボタンが切れる
+    context 'about-coderdojo-japan page - Google Form' do
+      before { get doc_path('about-coderdojo-japan') }
+
+      it('marks the form to return to its top after submit') { expect(response.body).to match(/<iframe id="google-form"[^>]* data-return-on-reload/) }
+      it('does not cut off the bottom of the form')          { expect(response.body).not_to match(/<iframe[^>]*docs\.google\.com\/forms[^>]*scrolling="no"/) }
+    end
   end
 end
