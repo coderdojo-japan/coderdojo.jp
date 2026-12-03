@@ -40,3 +40,19 @@ document.addEventListener('DOMContentLoaded', function() {
   document.head.appendChild(script);
 });
 
+// 埋め込んだ Google フォーム（/signup）: 送信すると iframe の中が読み直され、load が 2 回目に来る。
+// 送信後の画面は短く、iframe の上の方にしか出ないので、2 回目からは iframe の先頭へ戻す
+// （以前は空白だけが見え、「真っ白になったら上へ」の注記で案内していた）。
+// 「フォームをクリア」も読み直すが、中は別のドメインで見分けられない。高さは変えず、先頭へ戻すだけにする。
+// iframe の load は伝わらないので document の capture で受ける。このファイルは head で読むので、1 回目の load も数えられる
+(function() {
+  var loads = new WeakMap();
+  document.addEventListener('load', function(event) {
+    var frame = event.target;
+    if (!frame.matches || !frame.matches('iframe[data-return-on-reload]')) { return; }
+
+    var count = (loads.get(frame) || 0) + 1;
+    loads.set(frame, count);
+    if (count >= 2) { frame.scrollIntoView(); }
+  }, true);
+})();

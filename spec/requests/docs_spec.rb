@@ -79,6 +79,9 @@ RSpec.describe 'Docs', type: :request do
       it('contains Google Forms') { expect(response.body).to include('<iframe') }
       it('contains Google Forms URL') { expect(response.body).to include('docs.google.com/forms') }
       it('has no raw CONSTANT name')  { expect(response.body).not_to include('{{ INACTIVE_THRESHOLD_IN_MONTH }}') }
+
+      # 送信後に iframe の先頭へ戻す（app/assets/javascripts/pages.js）。属性が無いと送信後に画面が真っ白に見える
+      it('marks the form to return to its top after submit') { expect(response.body).to match(/<iframe id="google-form"[^>]* data-return-on-reload/) }
     end
   end
 end
