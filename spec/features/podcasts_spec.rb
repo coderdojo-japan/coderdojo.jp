@@ -45,6 +45,7 @@ RSpec.feature 'Podcasts', type: :feature do
       allow(Podcast).to  receive(:order).and_return([@podcast].reverse)
 
       visit '/podcasts'
+      expect(page).to have_css '#app h3#subscribe', text: 'アプリで聴く'
       within '#app .btn-cover' do
         expect(page).to have_link 'Apple Podcasts で聴く', href: Podcast::APPLE_PODCASTS_URL, class: 'btn-blue'
         expect(page).to have_link 'Spotify で聴く',        href: Podcast::SPOTIFY_URL,        class: 'btn-blue'
