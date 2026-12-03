@@ -244,5 +244,13 @@ CoderDojo Japan では、定期的にオンラインでミーティングを実�
   </blockquote>
 </div>
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfAkz4O_2aRnvLQwIHPhqiNg-boHKDFP9gOMl6yFTd_FW0q8w/viewform?embedded=true" width="100%" height="2000" frameborder="0" marginheight="0" marginwidth="0" scrolling="no" frameborder="no">読み込んでいます…</iframe>
+<iframe id="google-form" src="https://docs.google.com/forms/d/e/1FAIpQLSfAkz4O_2aRnvLQwIHPhqiNg-boHKDFP9gOMl6yFTd_FW0q8w/viewform?embedded=true" width="100%" height="1750" data-return-on-reload frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
 
+<style>
+  /* フォームの高さに 160px の余裕を足した値（必須の 3 問が空のまま送信を押すと、各問の下にエラー文が出て伸びる）。短いと下が切れるか、iframe の中でスクロールが起きる。
+     フォームの高さは iframe の幅ごとに Google フォームの URL を直接開いて測った（2026年12月: 720px で 1589px、450px で 1790px、290px で 2138px）。
+     設問を変えたら測り直す。送信後は app/assets/javascripts/pages.js が iframe の先頭へ戻す */
+  #google-form { height: 1750px; }
+  @media (max-width: 768px) { #google-form { height: 1950px; } }
+  @media (max-width: 480px) { #google-form { height: 2300px; } }
+</style>
