@@ -59,22 +59,13 @@ CoderDojo の立ち上げ申請がまだお済みでない場合は、下記ペ�
 
 <br>
 
-<iframe id="google-form" src="https://docs.google.com/forms/d/e/1FAIpQLSeq3k4q52gQgxf6emeqF9TYBXl_SxzhT87CUUoIc4uKNw2EYQ/viewform?embedded=true" width="100%" height="2600" frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
+<iframe id="google-form" src="https://docs.google.com/forms/d/e/1FAIpQLSeq3k4q52gQgxf6emeqF9TYBXl_SxzhT87CUUoIc4uKNw2EYQ/viewform?embedded=true" width="100%" height="2550" data-return-on-reload frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
 
 <style>
-  iframe { height: 2900px; }   /* Default height for desktop    */
-  /* Height adjustment for tablets
-  @media (max-width: 768px) {
-    iframe { height: 1000px; }
-  }
-  */
-  @media (max-width: 480px) { /* Height adjustment for mobile devices */
-    iframe { height: 3250px; }
-  }
-</style>
-
-<blockquote><center><small>「送信」ボタン押下後、画面が真っ白になったらページ上部にスクロールしてください。</small></center></blockquote>
-
-<style>
-  small::before { content: '' !important };
+  /* フォームの高さに少し余裕を足した値。短いと iframe の中でスクロールが起き、ページを送れなくなる。
+     フォームの高さは iframe の幅ごとに Google フォームの URL を直接開いて測った（2026年12月: 720px で 2448px、450px で 2791px、290px で 3493px）。
+     設問を変えたら測り直す。送信後は app/assets/javascripts/pages.js が iframe の先頭へ戻す */
+  #google-form { height: 2550px; }
+  @media (max-width: 768px) { #google-form { height: 2900px; } }
+  @media (max-width: 480px) { #google-form { height: 3500px; } }
 </style>

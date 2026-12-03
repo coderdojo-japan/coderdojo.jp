@@ -211,6 +211,10 @@ h1,h2,h3,h4,h5,h6 {
   scroll-margin-top: 100px;
   line-height: 1.7em;
 }
+// 送信後に先頭へ戻す Google フォームも、固定のヘッダーに隠れないようにする（pages.js）
+iframe[data-return-on-reload] {
+  scroll-margin-top: 100px;
+}
 
 .fontsize-bigger {
   font-size: 20px;
