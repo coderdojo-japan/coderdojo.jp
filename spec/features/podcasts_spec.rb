@@ -38,6 +38,19 @@ RSpec.feature 'Podcasts', type: :feature do
       expect(card).to have_css('.card-grid-title', text: '000 - 画像なし')
     end
 
+    scenario 'アプリで聴くボタンは Apple Podcasts と Spotify を同じ形で並べる' do
+      @podcast = create(:podcast)
+      allow(@podcast).to receive(:exist?) { true }
+      allow(@podcast).to receive(:content) { "title\nhttps://www.youtube.com/watch?v=test123\n" }
+      allow(Podcast).to  receive(:order).and_return([@podcast].reverse)
+
+      visit '/podcasts'
+      within '#app .btn-cover' do
+        expect(page).to have_link 'Apple Podcasts で聴く', href: Podcast::APPLE_PODCASTS_URL, class: 'btn-blue'
+        expect(page).to have_link 'Spotify で聴く',        href: Podcast::SPOTIFY_URL,        class: 'btn-blue'
+      end
+    end
+
     scenario 'Charter should be exist' do
       @podcast = create(:podcast)
       allow(@podcast).to receive(:exist?) { true }
