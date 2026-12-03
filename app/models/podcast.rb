@@ -3,6 +3,8 @@ class Podcast < ApplicationRecord
   DIR_PATH        = 'public/podcasts'
   WDAY2JAPANESE        = %w(日 月 火 水 木 金 土)
   YOUTUBE_PLAYLIST_ID  = 'PL94GDfaSQTmJxxnapafkApHYgQUJ6ABUU'
+  APPLE_PODCASTS_URL   = 'https://podcasts.apple.com/jp/podcast/dojocast/id1458122473'
+  SPOTIFY_URL          = 'https://open.spotify.com/show/2a31AnhS6bSO9eQBywc0KI'
   # Match timestamps at the beginning of lines (YouTube format)
   REGEX_TIMESTAMP  = /^((\d{1,2}:)?\d{1,2}:\d{2})/
   REGEX_YOUTUBE_ID = /watch\?v=([\w-]+)/
