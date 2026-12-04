@@ -235,22 +235,11 @@ CoderDojo Japan では、定期的にオンラインでミーティングを実�
 1. **情報の取り扱い:** 応募内容は[プライバシーポリシー](/privacy)にしたがって管理され、一般公開されることはありません ㊙️
 1. **応募後の流れ:** いただいた応募内容を拝見させていただき、さらに詳しい内容をインタビューで伺わせていただくことがあります。結果にかかわらず、１ヶ月以内にすべての応募者にメールにて返信いたします 📩
 1. **募集人数:** １名。_※ この公募で、上記「[定例会](#meeting)」の動画に出演していた宮島さんが理事になりました_ 👤
-1. **応募方法:** 下記フォームより各種項目を記載し、ご応募ください。自薦・他薦は問いません。他薦の場合は、推薦理由を書いていただけると嬉しいです 📝
+1. **応募方法:** 応募フォームより各種項目を記載し、ご応募ください。自薦・他薦は問いません。他薦の場合は、推薦理由を書いていただけると嬉しいです 📝
 
 
 <div style="padding-top: 10px; padding-bottom: 50px;">
   <blockquote>
-    <b>以下は募集当時の様子のアーカイブ版となります。</b>現在は公募の形を採っておりませんので、あらかじめご了承ください。
+    <b>応募の受け付けは終了しました。</b>上記は募集当時の様子のアーカイブ版で、応募フォームも閉じています。現在は公募の形を採っておりませんので、あらかじめご了承ください。
   </blockquote>
 </div>
-
-<iframe id="google-form" src="https://docs.google.com/forms/d/e/1FAIpQLSfAkz4O_2aRnvLQwIHPhqiNg-boHKDFP9gOMl6yFTd_FW0q8w/viewform?embedded=true" width="100%" height="1750" data-return-on-reload frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
-
-<style>
-  /* フォームの高さに 160px の余裕を足した値（必須の 3 問が空のまま送信を押すと、各問の下にエラー文が出て伸びる）。短いと下が切れるか、iframe の中でスクロールが起きる。
-     フォームの高さは iframe の幅ごとに Google フォームの URL を直接開いて測った（2026年12月: 720px で 1589px、450px で 1790px、290px で 2138px）。
-     設問を変えたら測り直す。送信後は app/assets/javascripts/pages.js が iframe の先頭へ戻す */
-  #google-form { height: 1750px; }
-  @media (max-width: 768px) { #google-form { height: 1950px; } }
-  @media (max-width: 480px) { #google-form { height: 2300px; } }
-</style>

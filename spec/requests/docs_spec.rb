@@ -84,12 +84,12 @@ RSpec.describe 'Docs', type: :request do
       it('marks the form to return to its top after submit') { expect(response.body).to match(/<iframe id="google-form"[^>]* data-return-on-reload/) }
     end
 
-    # 理事応募フォーム（アーカイブ）も、送信後に先頭へ戻す。scrolling="no" だとスマホ幅で送信ボタンが切れる
-    context 'about-coderdojo-japan page - Google Form' do
+    # 理事の公募は終わり、フォームは回答の受け付けを止めた。締め切りの画面だけの iframe を残さず、一文で伝える
+    context 'about-coderdojo-japan page - closed board application' do
       before { get doc_path('about-coderdojo-japan') }
 
-      it('marks the form to return to its top after submit') { expect(response.body).to match(/<iframe id="google-form"[^>]* data-return-on-reload/) }
-      it('does not cut off the bottom of the form')          { expect(response.body).not_to match(/<iframe[^>]*docs\.google\.com\/forms[^>]*scrolling="no"/) }
+      it('does not embed the closed Google Form') { expect(response.body).not_to include('docs.google.com/forms') }
+      it('says the application is closed')        { expect(response.body).to include('応募の受け付けは終了しました') }
     end
   end
 end
