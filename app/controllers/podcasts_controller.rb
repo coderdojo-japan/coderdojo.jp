@@ -14,6 +14,14 @@ class PodcastsController < ApplicationController
     respond_to do |format|
       format.html
       format.rss  { render 'feed', layout: false }
+      # GET /podcasts.json: 一覧だけ（各回の /podcasts/:id.json は 406 のまま。spec/requests/unknown_format_spec.rb）
+      # 出す項目は明示して固定する。公開した JSON は、ほかから使われると項目を消せなくなる
+      format.json do
+        render json: @episodes.map { |e|
+          e.as_json(only: %i[id title description published_date duration])
+           .merge('url' => podcast_url(e), 'audio_url' => e.enclosure_url)
+        }
+      end
     end
   end
 
