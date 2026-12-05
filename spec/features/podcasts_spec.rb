@@ -69,6 +69,26 @@ RSpec.feature 'Podcasts', type: :feature do
       expect(page).to have_http_status(:success)
     end
 
+    # 前後の回へのナビに、行き先の回の題名を切り詰めて出す（「« prev」だけでは行き先が分からない）
+    scenario '前後の回の題名がナビに出る（DB に無い回は prev / next だけ）' do
+      prev_one = create(:podcast, title: '001 - とても長い前の回の題名で、ナビの帯に入りきらないので切り詰めて出す回', enclosure_url: 'https://ccc.ddd/1.mp3')
+      @podcast = create(:podcast, title: '002 - この回', enclosure_url: 'https://ccc.ddd/2.mp3')
+      allow(@podcast).to receive(:exist?) { true }
+      allow(@podcast).to receive(:content) { "title\n収録日: 2019/05/10\nhttps://www.youtube.com/watch?v=test123\n..." }
+      allow(Podcast).to  receive(:find_by).with(id: @podcast.id.to_s) { @podcast }
+
+      visit "/podcasts/#{@podcast.id}"
+      expect(page).to have_http_status(:success)
+      prev_link = find_link(href: "/podcasts/#{prev_one.id}", match: :first)
+      expect(prev_link.text).to include 'prev'
+      expect(prev_link.text).to include 'とても長い前の回の題名'
+      expect(prev_link.text).not_to include '001 -'
+      expect(prev_link.text).not_to include '切り詰めて出す回' # 長い題名は切り詰める
+      expect(prev_link[:title]).to eq 'とても長い前の回の題名で、ナビの帯に入りきらないので切り詰めて出す回' # 全文はホバーで
+      next_link = find_link(href: "/podcasts/#{@podcast.id + 1}", match: :first)
+      expect(next_link.text.strip).to eq 'next »' # 次の回は DB に無いので題名は出さない
+    end
+
     scenario 'Load doc file with absolute path' do
       @podcast = create(:podcast)
       allow(@podcast).to receive(:exist?) { true }

@@ -6,9 +6,15 @@
 <%= image_tag('/podcasts/dojocast-cover.webp', alt: 'DojoCast Cover Photo', class: 'cover-wide') %>
 
 <style type="text/css">
-  .prev { display: table-cell; font-color: white; text-align: left;   }
-  .toc  { display: table-cell; font-color: white; text-align: center; }
-  .next { display: table-cell; font-color: white; text-align: right;  }
+  .prev { display: table-cell; font-color: white; text-align: left;   width: 40%; vertical-align: middle; }
+  .toc  { display: table-cell; font-color: white; text-align: center; width: 20%; vertical-align: middle; white-space: nowrap; }
+  .next { display: table-cell; font-color: white; text-align: right;  width: 40%; vertical-align: middle; }
+  .nav-title { font-weight: normal; font-size: 80%; line-height: 1.4; }
+  @media (max-width: 576px) {
+    .prev, .next { width: 35%; }
+    .toc { width: 30%; }
+    .nav-title { font-size: 70%; }
+  }
   .nav a:link, .nav a:visited { color: white; }
 
   h1#title    { margin-top:  30px; margin-bottom: 20px; text-align: center; }
