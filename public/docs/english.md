@@ -35,7 +35,7 @@ In the early days of CoderDojo, when it was present in fewer than 10 countries w
 
 <br>
 
-Like in other countires, the CoderDojo community in Japan has been growing steadily year after year. It is now reaching 200 active dojos (see details in the slides below).
+Like in other countries, the CoderDojo community in Japan has been growing steadily year after year. It is now reaching 200 active dojos (see details in the slides below).
 
 <div style="padding: 10px 0px;">
   <img loading='lazy' alt="How the CoderDojo community spreads out in Japan"
@@ -73,14 +73,14 @@ Since incorporated, as one of [the official national partners](https://codeclub.
 
 <div style="padding: 20px 0px;">
   <a href='https://www.pokemon-foundation.or.jp/news/5/'>
-    <img loading='lazy' alt="Number of coporate partners of CoderDojo Japan"
+    <img loading='lazy' alt="Number of corporate partners of CoderDojo Japan"
      src='/coderdojo-japan-partners.png' />
   </a>
 </div>
 
 <div style="padding: 20px 0px;">
   <a href='/podcasts/30'>
-    <img loading='lazy' alt="Number of coporate partners of CoderDojo Japan"
+    <img loading='lazy' alt="Number of corporate partners of CoderDojo Japan"
      src='/podcasts/30.png' />
   </a>
 </div>

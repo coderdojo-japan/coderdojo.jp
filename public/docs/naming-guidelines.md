@@ -38,7 +38,7 @@ CoderDojo の名前には、`道場名 @ スポンサー名` または `道場�
 
 <br>
 
-[![Multiple dojos in Chofu ara](/img/coderdojos-in-chofu.png)](/#dojos)
+[![Multiple dojos in Chofu area](/img/coderdojos-in-chofu.png)](/#dojos)
 
 <br>
 

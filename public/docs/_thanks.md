@@ -51,7 +51,7 @@ CoderDojo については下記スライドにまとめられております。�
 
 ## [<i class="fa-solid fa-handshake"></i>️](#partnership) 法人のご担当者さまへ {#partnership}
 
-一般社団法人 CoderDojo Japan と[パートナーシップ](https://coderdojo.jp/partnership)を結び、CoderDojo コミュニティと様々な連携に取り組むことも可能です。これまでにも、次のようなの取り組みがありました。
+一般社団法人 CoderDojo Japan と[パートナーシップ](https://coderdojo.jp/partnership)を結び、CoderDojo コミュニティと様々な連携に取り組むことも可能です。これまでにも、次のような取り組みがありました。
 
 - - [プログラミングでポケモンを動かすワークショップが、全国の CoderDojo で実施可能に。 ](https://prtimes.jp/main/html/rd/p/000000003.000038935.html)
 - - [ポケットサイズの教育用コンピューター「micro:bit」、CoderDojo に 1500 台寄贈](https://prtimes.jp/main/html/rd/p/000000007.000038935.html)

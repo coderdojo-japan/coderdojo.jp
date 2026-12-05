@@ -817,7 +817,7 @@
   order: '121002'
   created_at: '2016-04-27'
   inactivated_at: '2025-03-01'
-  note: Inactived at 2025-03-01
+  note: Inactivated at 2025-03-01
   name: 若葉みつわ台
   prefecture_id: 12
   url: https://wakaba.coderdojo.chiba.jp/
@@ -1072,7 +1072,7 @@
   order: '122271'
   created_at: '2016-11-08'
   inactivated_at: '2025-02-24'
-  note: Last sessiono confirmed @ 2024/02/24 https://www.facebook.com/coderdojourayasu/posts/pfbid06TXfFAg3X8onDATXvDud1RKTL6kFDQBKApTCMgYoZN7hGxRkZ2MYoJo75J1fcEY6l?locale=ja_JP
+  note: Last session confirmed @ 2024/02/24 https://www.facebook.com/coderdojourayasu/posts/pfbid06TXfFAg3X8onDATXvDud1RKTL6kFDQBKApTCMgYoZN7hGxRkZ2MYoJo75J1fcEY6l?locale=ja_JP
   name: 浦安
   prefecture_id: 12
   url: http://urayasu.coderdojo.chiba.jp/
@@ -2391,7 +2391,7 @@
   description: 飯田市で第2土曜開催
   tags:
   - Scratch
-  - micro.bit
+  - micro:bit
   - Webサイト
   - Minecraft
   - M5Stack
@@ -2415,7 +2415,7 @@
   order: '202096'
   created_at: '2020-01-19'
   inactivated_at: '2024-07-30'
-  note: Last sesion was 2023-03-25 https://www.facebook.com/CoderDojoIna
+  note: Last session was 2023-03-25 https://www.facebook.com/CoderDojoIna
   name: 伊那
   prefecture_id: 20
   url: https://coderdojo-ina.connpass.com/
