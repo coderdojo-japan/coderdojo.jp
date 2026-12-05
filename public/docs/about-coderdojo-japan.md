@@ -98,7 +98,7 @@ CoderDojo Japan では、[上記の定款](#teikan)に定められた事業内�
    - 実例: [☯️ DecaDojo](https://decadojo.coderdojo.jp/)、[DojoCon Japan](https://dojocon.coderdojo.jp/)、[Coolest Projects Japan](https://coolestprojects2026.coderdojo.jp/)
    - 実例: [☯️ CoderDojo のオープンデータが、デジタル庁が推進する地域の Well-Being 指標のデジタル生活指数に採用 - Facebook](https://www.facebook.com/groups/coderdojo.jp/permalink/24963750126645051/)<br><br>
 
-- **(4) 国内外の「CoderDojo」に関する普及および゙広報に関する活動**
+- **(4) 国内外の「CoderDojo」に関する普及および広報に関する活動**
    - 内容: News サイトや SNS、Podcast などで CoderDojo 活動の周知を支援します
    - 詳細: [DojoLetter](https://news.coderdojo.jp/category/dojoletterバックナンバー/)、[Facebook](https://www.facebook.com/coderdojo.jp) や [X](https://x.com/CoderDojoJapan) (旧: Twitter) アカウント、[DojoCast](/podcasts) からご確認いただけます
    - 実例: [📣 NGOsource による認証を取得し、米国の財団等と協力・連携を進めやすい体制に。 - Facebook](https://www.facebook.com/coderdojo.jp/posts/pfbid02HfUfk8L9jgDkpPL5nmBYqyhtVHrx2xmqLhM16jUbFbx5EcX7U8eCaw8GFaW3kQ8Ql)
@@ -133,7 +133,7 @@ info@coderdojo.jp
 
 ## [📜](#history) 法人設立から現在までの経緯 {#history}
 
-一般社団法人 CoderDojo Japan は、CoderDojo Foundation の承認にもと、[@yasulab](https://twitter.com/yasulab) と [@tkc49](https://twitter.com/tkc49) によって[2016年に設立](https://dojocon2016.coderdojo.jp/2016/09/04/coderdojo-japan-was-established.html)されました。
+一般社団法人 CoderDojo Japan は、CoderDojo Foundation の承認のもと、[@yasulab](https://twitter.com/yasulab) と [@tkc49](https://twitter.com/tkc49) によって[2016年に設立](https://dojocon2016.coderdojo.jp/2016/09/04/coderdojo-japan-was-established.html)されました。
 
 <br>
 
