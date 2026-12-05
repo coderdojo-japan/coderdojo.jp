@@ -18,6 +18,11 @@ class Podcast < ApplicationRecord
   validates :published_date, presence: true
 
   # instance methods
+  # 題名の頭の番号（「036 - 」）を外したもの。番号の形だけを外し、題名の中の「-」（Wi-Fi など）は残す
+  def title_without_number
+    title.sub(/\A\d+\s*-\s*/, '')
+  end
+
   def path
     "#{DIR_PATH}/#{id}.md"
   end

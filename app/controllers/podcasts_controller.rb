@@ -36,6 +36,8 @@ class PodcastsController < ApplicationController
     @title   = @episode.title.split('-').last.strip
     @date    = @episode.published_date.strftime("%Y年%-m月%-d日（#{Podcast::WDAY2JAPANESE[@episode.published_date.wday]}）")
     @youtube_id = @episode.youtube_id
+    # ナビに前後の回の題名を出すため、前後の回を 1 回でまとめて引く（DB に無い回は nil で、題名を出さない）
+    @neighbors = Podcast.where(id: [@episode.id - 1, @episode.id + 1]).index_by(&:id)
     @content = Kramdown::Document.new(
                                   self.convert_shownote(@episode.content),
                                   input: 'GFM').to_html
