@@ -10,10 +10,11 @@
   .toc  { display: table-cell; font-color: white; text-align: center; width: 20%; vertical-align: middle; white-space: nowrap; }
   .next { display: table-cell; font-color: white; text-align: right;  width: 40%; vertical-align: middle; }
   .nav-title { font-weight: normal; font-size: 80%; line-height: 1.4; }
+  /* スマホ幅では題名を出さない（帯が 2 倍近くの高さになる。ホバーも無い） */
   @media (max-width: 576px) {
     .prev, .next { width: 35%; }
     .toc { width: 30%; }
-    .nav-title { font-size: 70%; }
+    .nav-title { display: none; }
   }
   .nav a:link, .nav a:visited { color: white; }
 

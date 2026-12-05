@@ -6,7 +6,7 @@
     <% if @episode.exist?(offset: -1) %>
       <%= link_to podcast_path(@episode.id - 1), title: prev_one&.title_without_number || '前のエピソードを見る' do %>
 	&laquo; prev
-	<% if prev_one %><br><span class="nav-title"><%= truncate(prev_one.title_without_number, length: 24) %></span><% end %>
+	<% if prev_one %><span class="nav-title"><br><%= truncate(prev_one.title_without_number, length: 24) %></span><% end %>
       <% end %>
     <% else %>
       <%= link_to '&laquo; Top'.html_safe, podcasts_path %>
@@ -19,7 +19,7 @@
     <% if @episode.exist?(offset: +1) %>
       <%= link_to podcast_path(@episode.id + 1), title: next_one&.title_without_number || '次のエピソードを見る' do %>
 	next &raquo;
-	<% if next_one %><br><span class="nav-title"><%= truncate(next_one.title_without_number, length: 24) %></span><% end %>
+	<% if next_one %><span class="nav-title"><br><%= truncate(next_one.title_without_number, length: 24) %></span><% end %>
       <% end %>
     <% else %>
       <%= link_to 'Top &raquo;'.html_safe, podcasts_path %>
