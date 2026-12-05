@@ -19,7 +19,7 @@ class PodcastsController < ApplicationController
       format.json do
         render json: @episodes.map { |e|
           e.as_json(only: %i[id title description published_date duration])
-           .merge('url' => podcast_url(e), 'audio_url' => e.enclosure_url)
+           .merge('url' => helpers.sanitize_url(podcast_url(e)), 'audio_url' => e.enclosure_url) # Host が壊れていても 500 にしない（spec/requests/broken_host_spec.rb）
         }
       end
     end

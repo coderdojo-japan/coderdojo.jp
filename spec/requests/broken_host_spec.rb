@@ -49,6 +49,14 @@ RSpec.describe 'Host ヘッダが壊れているリクエスト', type: :request
     expect(response.status).not_to eq 500
   end
 
+  # 各回の URL を podcast_url から組み立てている（JSON にする時に落ちる）
+  it '/podcasts.json が 500 にならない' do
+    create(:podcast)
+    get '/podcasts.json', headers: { 'HTTP_HOST' => BROKEN_HOST }
+
+    expect(response.status).not_to eq 500
+  end
+
   # フィードの URL も full_url から組み立てている
   it '/news.rss が 500 にならない' do
     get '/news.rss', headers: { 'HTTP_HOST' => BROKEN_HOST }
