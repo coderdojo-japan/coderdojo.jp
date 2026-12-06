@@ -19,6 +19,10 @@ module CoderdojoJp
     # 有効なままだと image_processing gem が無いという WARN が起動のたびに出る（spec/active_storage_spec.rb）
     config.active_storage.variant_processor = :disabled
 
+    # ActionCable を使っていないので、rails/all が自動で作る /cable の入口を作らない。
+    # 開けたままだと、WebSocket の実装の脆弱性が外から届く（spec/requests/action_cable_mount_spec.rb）
+    config.action_cable.mount_path = nil
+
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.
