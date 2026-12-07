@@ -23,6 +23,10 @@ module CoderdojoJp
     # 開けたままだと、WebSocket の実装の脆弱性が外から届く（spec/requests/action_cable_mount_spec.rb）
     config.action_cable.mount_path = nil
 
+    # Active Storage を使っていない（添付ファイルもテーブルも無い）ので、rails/all が自動で作る
+    # /rails/active_storage/* の入口を作らない。直接アップロードの POST がテーブル無しで 500 になる（spec/requests/active_storage_routes_spec.rb）
+    config.active_storage.draw_routes = false
+
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.
