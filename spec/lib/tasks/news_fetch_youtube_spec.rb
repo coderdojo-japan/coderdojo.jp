@@ -15,6 +15,14 @@ RSpec.describe 'fetch_youtube_posts' do
   let(:feed)       { Rails.root.join('spec', 'fixtures', 'youtube_feed.xml').to_s }
   let(:empty_feed) { Rails.root.join('spec', 'fixtures', 'empty_youtube_feed.xml').to_s }
 
+  # Shorts は RSS の link が /shorts/ID になる。URL は動画の ID から作り、ほかの動画と同じ形にそろえる
+  it 'Shorts も止まらずに取り、URL を watch?v= の形にする' do
+    shorts_feed = Rails.root.join('spec', 'fixtures', 'youtube_shorts_feed.xml').to_s
+    expect(send(:fetch_youtube_posts, shorts_feed, 'テスト').first)
+      .to include('url' => 'https://www.youtube.com/watch?v=AbCdEfGhIjK',
+                  'image_url' => 'https://i.ytimg.com/vi/AbCdEfGhIjK/hqdefault.jpg')
+  end
+
   it 'チャンネルの RSS（Atom）から、動画の URL・題名・公開日時（JST）・サムネイル・チャンネル名を取る' do
     expect(send(:fetch_youtube_posts, feed, 'Coolest Projects Japan')).to eq [{
       'url'          => 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA',
