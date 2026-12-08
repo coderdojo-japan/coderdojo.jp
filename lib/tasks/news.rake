@@ -157,6 +157,12 @@ def carry_over_youtube_posts(previous_items, fetched_items)
   end
 end
 
+# news.yml に書き出す 1 件（キーの順を固定し、無いキーは書かない）。
+# キーを足したら、ここにも足す（足し忘れると毎日の news:fetch でそのキーが消える）
+def news_yaml_entry(item)
+  item.slice('id', 'url', 'title', 'published_at', 'image_url', 'channel').compact
+end
+
 namespace :news do
   desc "ニュースフィードを取得し、#{NEWS_YAML_PATH} を作り直す（YouTube の動画は前回の分を引き継ぐ）"
   task fetch: :environment do
@@ -209,17 +215,9 @@ namespace :news do
     items_by_oldest = items.sort_by    { |item| item['published_at'] }
     items_by_oldest.each.with_index(1) { |item, index| item['id'] = index }
 
-    # 4. 最新順にソートして YAML ファイルに書き出す（キー順序: id, url, title, published_at）
+    # 4. 最新順にソートして YAML ファイルに書き出す（キーの順は news_yaml_entry）
     File.open(NEWS_YAML_PATH, 'w') do |file|
-      file.write(items_by_oldest.reverse.map do |item|
-        {
-          'id'           => item['id'],
-          'url'          => item['url'],
-          'title'        => item['title'],
-          'published_at' => item['published_at'],
-          'image_url'    => item['image_url']
-        }.compact
-      end.to_yaml(line_width: -1))
+      file.write(items_by_oldest.reverse.map { news_yaml_entry(it) }.to_yaml(line_width: -1))
     end
 
     TASK_LOGGER.info("✅ 合計 #{items_by_oldest.size} 件を news.yml に保存しました")

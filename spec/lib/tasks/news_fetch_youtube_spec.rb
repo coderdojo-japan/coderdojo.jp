@@ -52,3 +52,21 @@ RSpec.describe 'carry_over_youtube_posts' do
     expect(send(:carry_over_youtube_posts, [news_post], [])).to eq []
   end
 end
+
+# news.yml に書き出す 1 件。書き出すキーを決め打ちしているので、足したキー（channel）を落とすと
+# 毎日の news:fetch で消え、トップページの動画がチャンネルを見分けられなくなる
+RSpec.describe 'news_yaml_entry' do
+  before(:all) do
+    Rake.application = Rake::Application.new
+    Rails.application.load_tasks
+  end
+
+  it 'id・url・title・published_at・image_url・channel をこの順に書き、無いキーは書かない' do
+    item = { 'channel' => 'DojoCon Japan', 'title' => '動画', 'url' => 'https://www.youtube.com/watch?v=a',
+             'published_at' => '2026-11-13T18:00:00+09:00', 'id' => 1, 'image_url' => nil, 'extra' => 'x' }
+
+    entry = send(:news_yaml_entry, item)
+    expect(entry.keys).to eq %w[id url title published_at channel]
+    expect(entry['channel']).to eq 'DojoCon Japan'
+  end
+end
