@@ -59,6 +59,16 @@ class News < ApplicationRecord
     title[/\ADojoLetter Vol\.\d+/] || published_at&.strftime('%m/%d')
   end
 
+  # 押すと何が開くかを、押す前に分かるように示すカードの札
+  def card_label
+    case url
+    when URL_YOUTUBE; 'YouTube で見る'
+    when URL_PRTIMES; 'PR TIMES で読む'
+    when URL_PODCAST; 'DojoCast で聴く'
+    when URL_NEWS;    'ニュースを読む'
+    end
+  end
+
   def link_url
     # Convert absolute podcast URLs to relative paths for local development
     if url.match?(URL_PODCAST) && url.match?(URL_ROOT)

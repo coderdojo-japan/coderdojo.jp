@@ -199,7 +199,7 @@
     <% @news_items.each do |news| %>
       <%= render 'shared/card_grid_item', href: news.link_url, title: news.formatted_title,
                  image: news.card_image, placeholder: news.card_placeholder,
-                 external: !news.internal_link? %>
+                 external: !news.internal_link?, label: news.card_label %>
     <% end %>
   </div>
 

@@ -1204,6 +1204,7 @@ section {
   }
 }
 .card-grid-image {
+  position: relative; // 右下に重ねる札（.card-grid-label）の基準
   display: block;
   aspect-ratio: 16 / 9; // DojoCast の表紙は 16:9（yasslab.jp は OGP の 128:67）。下の題字が切れないように合わせる
   background: #f3f5f8;
@@ -1243,5 +1244,25 @@ section {
   @media (max-width: 767px) {
     font-size: 82%;
     line-height: 1.45;
+  }
+}
+// 押すと何が開くか（YouTube の動画など）を、押す前に分かるようにする札。
+// YouTube のサムネイルの再生時間のように、画像の右下に重ねる
+.card-grid-label {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 13px; // プレースホルダーの大きな文字（180%）を受け継がない
+  font-weight: 700;
+  line-height: 1.4;
+
+  @media (max-width: 767px) {
+    right: 6px;
+    bottom: 6px;
+    font-size: 11px;
   }
 }
