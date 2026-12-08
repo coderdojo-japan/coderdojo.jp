@@ -1163,11 +1163,22 @@ section {
 .card-grid-article {
   min-width: 0;
 }
+// 年の見出しは、両側に線を引いて区切りにも見せる（----- 2025年 -----）
 .card-grid-year {
   grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 24px;
   margin: 0;
   padding-top: 22px;
   text-align: center;
+
+  &::before,
+  &::after {
+    content: '';
+    flex: 1;
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+  }
 
   &:first-child {
     padding-top: 0;
