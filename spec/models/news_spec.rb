@@ -39,6 +39,23 @@ RSpec.describe News, type: :model do
     end
   end
 
+  describe '#card_label（押すと何が開くかを示すカードの札）' do
+    {
+      'https://www.youtube.com/watch?v=Jbm3Fe7GhzA'                     => 'YouTube で見る',
+      'https://prtimes.jp/main/html/rd/p/000000001.000038935.html'      => 'PR TIMES で読む',
+      'https://coderdojo.jp/podcasts/36'                                => 'DojoCast で聴く',
+      'https://news.coderdojo.jp/2026/12/05/dojoletter/'                => 'ニュースを読む',
+    }.each do |url, label|
+      it "#{url} は「#{label}」" do
+        expect(build(:news, url: url).card_label).to eq label
+      end
+    end
+
+    it 'どれにも当たらない URL は札を出さない' do
+      expect(build(:news, url: 'https://example.com/article').card_label).to be_nil
+    end
+  end
+
   describe 'バリデーション' do
     let(:news) { build(:news) }
 

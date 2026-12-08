@@ -1163,11 +1163,22 @@ section {
 .card-grid-article {
   min-width: 0;
 }
+// 年の見出しは、両側に線を引いて区切りにも見せる（----- 2025年 -----）
 .card-grid-year {
   grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 24px;
   margin: 0;
   padding-top: 22px;
   text-align: center;
+
+  &::before,
+  &::after {
+    content: '';
+    flex: 1;
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+  }
 
   &:first-child {
     padding-top: 0;
@@ -1232,5 +1243,18 @@ section {
   @media (max-width: 767px) {
     font-size: 82%;
     line-height: 1.45;
+  }
+}
+// 押すと何が開くか（YouTube の動画など）を、押す前に分かるようにする札
+.card-grid-label {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2275ca;
+  font-size: 85%;
+  font-weight: 700;
+
+  @media (max-width: 767px) {
+    margin-top: 6px;
+    font-size: 72%;
   }
 }

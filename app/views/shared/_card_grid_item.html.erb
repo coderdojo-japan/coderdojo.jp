@@ -13,6 +13,9 @@
     <% end %>
     <span class="card-grid-body">
       <span class="card-grid-title"><%= title %></span>
+      <% if local_assigns[:label] %>
+        <span class="card-grid-label"><%= label %><% if local_assigns[:external] %> <i class="far fa-external-link" aria-hidden="true"></i><% end %></span>
+      <% end %>
     </span>
   </a>
 </article>

@@ -11,6 +11,21 @@ RSpec.feature 'ニュースの一覧のカード', type: :feature do
     expect(card).to have_css('.card-grid-title', text: '🎁 450 台のボードを寄贈')
   end
 
+  scenario 'カードの札で、押すと何が開くかを示す（別タブで開くものには外部リンクの印を付ける）' do
+    video   = create(:news, title: 'Digest - Coolest Projects Japan 2026', url: 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA')
+    podcast = create(:news, title: '036 - DojoCon Japan 2026 ふりかえり', url: 'https://coderdojo.jp/podcasts/36')
+
+    visit news_index_path
+    card = find(".card-grid a.card-grid-item[href='#{video.link_url}']")
+    expect(card[:target]).to eq '_blank'
+    expect(card).to have_css('.card-grid-label', text: 'YouTube で見る')
+    expect(card).to have_css('.card-grid-label .fa-external-link')
+
+    card = find(".card-grid a.card-grid-item[href='#{podcast.link_url}']")
+    expect(card).to have_css('.card-grid-label', text: 'DojoCast で聴く')
+    expect(card).not_to have_css('.card-grid-label .fa-external-link')
+  end
+
   scenario 'DojoLetter は画像の代わりに号数を出す' do
     create(:news, title: 'DojoLetter Vol.102 2026年09月号', image_url: nil)
 
