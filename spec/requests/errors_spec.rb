@@ -35,6 +35,16 @@ RSpec.describe 'Errors', type: :request do
       expect(response.body).to include(error_desc(404))
     end
 
+    it 'links to X with a button instead of the embedded timeline' do
+      with_exceptions_app do
+        get '/does_not_exist'
+      end
+      expect(response.body).to include('href="/"')
+      expect(response.body).to include('href="https://x.com/CoderDojoJapan"')
+      expect(response.body).not_to include('twitter-timeline')
+      expect(response.body).not_to include('platform.twitter.com/widgets.js')
+    end
+
     it 'renders the 422 error page' do
       with_exceptions_app do
         get '/trigger_422'
