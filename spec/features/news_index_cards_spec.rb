@@ -18,7 +18,7 @@ RSpec.feature 'ニュースの一覧のカード', type: :feature do
     visit news_index_path
     card = find(".card-grid a.card-grid-item[href='#{video.link_url}']")
     expect(card[:target]).to eq '_blank'
-    expect(card).to have_css('.card-grid-label', text: 'YouTube で見る')
+    expect(card).to have_css('.card-grid-image .card-grid-label', text: 'YouTube で見る')
     expect(card).to have_css('.card-grid-label .fa-external-link')
 
     card = find(".card-grid a.card-grid-item[href='#{podcast.link_url}']")

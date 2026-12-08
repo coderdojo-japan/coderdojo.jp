@@ -1163,22 +1163,11 @@ section {
 .card-grid-article {
   min-width: 0;
 }
-// 年の見出しは、両側に線を引いて区切りにも見せる（----- 2025年 -----）
 .card-grid-year {
   grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  gap: 24px;
   margin: 0;
   padding-top: 22px;
   text-align: center;
-
-  &::before,
-  &::after {
-    content: '';
-    flex: 1;
-    border-top: 1px solid rgba(0, 0, 0, 0.15);
-  }
 
   &:first-child {
     padding-top: 0;
@@ -1204,6 +1193,7 @@ section {
   }
 }
 .card-grid-image {
+  position: relative; // 右下に重ねる札（.card-grid-label）の基準
   display: block;
   aspect-ratio: 16 / 9; // DojoCast の表紙は 16:9（yasslab.jp は OGP の 128:67）。下の題字が切れないように合わせる
   background: #f3f5f8;
@@ -1245,16 +1235,23 @@ section {
     line-height: 1.45;
   }
 }
-// 押すと何が開くか（YouTube の動画など）を、押す前に分かるようにする札
+// 押すと何が開くか（YouTube の動画など）を、押す前に分かるようにする札。
+// YouTube のサムネイルの再生時間のように、画像の右下に重ねる
 .card-grid-label {
-  display: inline-block;
-  margin-top: 10px;
-  color: #2275ca;
-  font-size: 85%;
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 13px; // プレースホルダーの大きな文字（180%）を受け継がない
   font-weight: 700;
+  line-height: 1.4;
 
   @media (max-width: 767px) {
-    margin-top: 6px;
-    font-size: 72%;
+    right: 6px;
+    bottom: 6px;
+    font-size: 11px;
   }
 }

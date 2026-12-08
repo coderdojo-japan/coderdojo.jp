@@ -2,20 +2,19 @@
 <% placeholder = local_assigns[:placeholder] || local_assigns[:date]&.strftime('%m/%d') %>
 <article class="card-grid-article">
   <a class="card-grid-item" href="<%= href %>"<%= ' target="_blank"'.html_safe if local_assigns[:external] %>>
-    <% if image.present? %>
-      <span class="card-grid-image">
+    <span class="card-grid-image<%= ' card-grid-image-placeholder' if image.blank? %>">
+      <% if image.present? %>
         <img src="<%= image %>" alt="<%= title %>" loading="lazy">
-      </span>
-    <% else %>
-      <span class="card-grid-image card-grid-image-placeholder">
+      <% else %>
         <span><%= placeholder %></span>
-      </span>
-    <% end %>
-    <span class="card-grid-body">
-      <span class="card-grid-title"><%= title %></span>
+      <% end %>
+      <%# 押すと何が開くかを、YouTube の再生時間の表示のように画像の右下に重ねる %>
       <% if local_assigns[:label] %>
         <span class="card-grid-label"><%= label %><% if local_assigns[:external] %> <i class="far fa-external-link" aria-hidden="true"></i><% end %></span>
       <% end %>
+    </span>
+    <span class="card-grid-body">
+      <span class="card-grid-title"><%= title %></span>
     </span>
   </a>
 </article>
