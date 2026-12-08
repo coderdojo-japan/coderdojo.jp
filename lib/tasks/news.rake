@@ -135,8 +135,10 @@ def fetch_youtube_posts(feed_url, channel_name)
   raise "YouTube（#{channel_name}）から取得した動画が 0 件です" if feed.items.empty?
 
   feed.items.map do |entry|
-    url      = entry.link.href
-    video_id = url[/[?&]v=([\w-]+)/, 1] or raise "YouTube（#{channel_name}）の動画の ID が読めません: #{url}"
+    # 動画の ID は entry の id（yt:video:ID）から読む。link は Shorts だと /shorts/ID になるので使わず、
+    # URL は ID から watch?v= の形で作り直す（News::URL_YOUTUBE に当てはまるようにそろえる）
+    video_id = entry.id.content[/\Ayt:video:([\w-]+)\z/, 1] or raise "YouTube（#{channel_name}）の動画の ID が読めません: #{entry.id.content}"
+    url      = "https://www.youtube.com/watch?v=#{video_id}"
 
     {
       'url'          => url,
