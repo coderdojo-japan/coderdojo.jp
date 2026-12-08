@@ -4,6 +4,7 @@ class News < ApplicationRecord
   URL_PODCAST  = %r{coderdojo\.jp/podcasts/\d+}.freeze
   URL_PRTIMES  = %r{prtimes\.jp}.freeze
   URL_NEWS     = %r{news\.coderdojo\.jp}.freeze
+  URL_YOUTUBE  = %r{\Ahttps://www\.youtube\.com/watch\?v=}.freeze
   ROOT_DOMAIN  = 'https://coderdojo.jp'.freeze
 
   # 一覧のカードの画像を手元から配る置き場（rails news:thumbnails で作る）。
@@ -32,6 +33,8 @@ class News < ApplicationRecord
               '📻'
             elsif url.match?(URL_PRTIMES)
               '📢'
+            elsif url.match?(URL_YOUTUBE)
+              '📺'
             elsif title.include?('寄贈')
               '🎁'
             else
@@ -76,6 +79,7 @@ class News < ApplicationRecord
     when URL_PODCAST; 'ポッドキャスト'
     when URL_PRTIMES; 'プレスリリース'
     when URL_NEWS;    'お知らせ'
+    when URL_YOUTUBE; '動画'
     else
       'ニュース'
     end

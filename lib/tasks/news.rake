@@ -9,6 +9,12 @@ DOJO_NEWS_JSON = 'https://news.coderdojo.jp/wp-json/wp/v2/posts'.freeze
 PR_TIMES_FEED  = 'https://prtimes.jp/companyrdf.php?company_id=38935'.freeze
 DOJO_CAST_FEED = 'https://coderdojo.jp/podcasts.rss'.freeze
 
+# 公式カンファレンスの YouTube チャンネル（CoderDojo Japan のチャンネルは DojoCast として載せているので含めない）
+YOUTUBE_FEEDS  = {
+  'DojoCon Japan'          => 'https://www.youtube.com/feeds/videos.xml?channel_id=UCX3tz875ZDtU85rFkYuwl5w',
+  'Coolest Projects Japan' => 'https://www.youtube.com/feeds/videos.xml?channel_id=UCQLuJ1IPTdgEfaf-41DVaEQ',
+}.freeze
+
 NEWS_YAML_PATH = 'db/news.yml'.freeze
 NEWS_LOGS_PATH = 'log/news.log'.freeze
 TASK_LOGGER    = ActiveSupport::BroadcastLogger.new(
@@ -123,8 +129,35 @@ def fetch_podcast_posts(rss_feed_url)
   end
 end
 
+# YouTube チャンネルの RSS（Atom）から動画を取得するメソッド
+def fetch_youtube_posts(feed_url, channel_name)
+  feed = RSS::Parser.parse(feed_url, false)
+  raise "YouTube（#{channel_name}）から取得した動画が 0 件です" if feed.items.empty?
+
+  feed.items.map do |entry|
+    url      = entry.link.href
+    video_id = url[/[?&]v=([\w-]+)/, 1] or raise "YouTube（#{channel_name}）の動画の ID が読めません: #{url}"
+
+    {
+      'url'          => url,
+      'title'        => entry.title.content,
+      'published_at' => entry.published.content.in_time_zone('Asia/Tokyo').iso8601,
+      'image_url'    => "https://i.ytimg.com/vi/#{video_id}/hqdefault.jpg"
+    }
+  end
+end
+
+# YouTube の RSS は新しい 15 本までしか返さないので、前回の news.yml にあって今回の RSS に無い動画は引き継ぐ
+# （引き継がないと古い動画が日ごとに消え、1 割の下限でも止まる）。消したい動画は db/news.yml から手で消す
+def carry_over_youtube_posts(previous_items, fetched_items)
+  fetched_urls = fetched_items.map { it['url'] }
+  previous_items.filter_map do |item|
+    item.except('id') if item['url'].match?(News::URL_YOUTUBE) && !fetched_urls.include?(item['url'])
+  end
+end
+
 namespace :news do
-  desc "ニュースフィードを取得し、#{NEWS_YAML_PATH} を再構築（冪等）"
+  desc "ニュースフィードを取得し、#{NEWS_YAML_PATH} を作り直す（YouTube の動画は前回の分を引き継ぐ）"
   task fetch: :environment do
     # ロガー設定（ファイル＋コンソール出力）
     TASK_LOGGER.info('==== START news:fetch ====')
@@ -146,7 +179,7 @@ namespace :news do
         }
       }
     else
-      # 本番環境: WordPress REST API + PR TIMES RSS + Podcast RSS
+      # 本番環境: WordPress REST API + PR TIMES RSS + Podcast RSS + YouTube RSS
       dojo_news_items = fetch_dojo_news_posts(DOJO_NEWS_JSON)
       TASK_LOGGER.info("📰 news.coderdojo.jp から #{dojo_news_items.size} 件を取得")
 
@@ -156,7 +189,12 @@ namespace :news do
       podcast_items = fetch_podcast_posts(DOJO_CAST_FEED)
       TASK_LOGGER.info("📻 DojoCast から #{podcast_items.size} 件を取得")
 
-      items = dojo_news_items + prtimes_items + podcast_items
+      youtube_items = YOUTUBE_FEEDS.flat_map do |channel_name, feed_url|
+        fetch_youtube_posts(feed_url, channel_name).tap { TASK_LOGGER.info("📺 YouTube（#{channel_name}）から #{it.size} 件を取得") }
+      end
+      youtube_items += carry_over_youtube_posts(previous_items, youtube_items)
+
+      items = dojo_news_items + prtimes_items + podcast_items + youtube_items
     end
 
     # 取得元が記事の一部しか返さないと、news.yml が縮み、デプロイ時の news:upsert が DB から記事を消す。
