@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCQLuJ1IPTdgEfaf-41DVaEQ"/>
+ <id>yt:channel:QLuJ1IPTdgEfaf-41DVaEQ</id>
+ <title>Coolest Projects Japan</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCQLuJ1IPTdgEfaf-41DVaEQ"/>
+ <author>
+  <name>Coolest Projects Japan</name>
+  <uri>https://www.youtube.com/channel/UCQLuJ1IPTdgEfaf-41DVaEQ</uri>
+ </author>
+ <published>2026-04-28T13:31:11+00:00</published>
+</feed>

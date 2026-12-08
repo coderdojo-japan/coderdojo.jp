@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCQLuJ1IPTdgEfaf-41DVaEQ"/>
+ <id>yt:channel:QLuJ1IPTdgEfaf-41DVaEQ</id>
+ <yt:channelId>QLuJ1IPTdgEfaf-41DVaEQ</yt:channelId>
+ <title>Coolest Projects Japan</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCQLuJ1IPTdgEfaf-41DVaEQ"/>
+ <author>
+  <name>Coolest Projects Japan</name>
+  <uri>https://www.youtube.com/channel/UCQLuJ1IPTdgEfaf-41DVaEQ</uri>
+ </author>
+ <published>2026-04-28T13:31:11+00:00</published>
+ <entry>
+  <id>yt:video:Jbm3Fe7GhzA</id>
+  <yt:videoId>Jbm3Fe7GhzA</yt:videoId>
+  <yt:channelId>UCQLuJ1IPTdgEfaf-41DVaEQ</yt:channelId>
+  <title>Digest - Coolest Projects Japan 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=Jbm3Fe7GhzA"/>
+  <author>
+   <name>Coolest Projects Japan</name>
+   <uri>https://www.youtube.com/channel/UCQLuJ1IPTdgEfaf-41DVaEQ</uri>
+  </author>
+  <published>2026-04-29T21:45:28+00:00</published>
+  <updated>2026-11-21T03:59:18+00:00</updated>
+  <media:group>
+   <media:title>Digest - Coolest Projects Japan 2026</media:title>
+   <media:content url="https://www.youtube.com/v/Jbm3Fe7GhzA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/Jbm3Fe7GhzA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>2026年3月29日、名古屋市のなごのキャンパスで開催された、日本初開催 Coolest Projects Japan 2026 の模様を7分のダイジェスト動画にまとめました。展示された全79作品も紹介。当日の熱気を味わっていただけると幸いです
+
+#coderdojo  #CoolestProjects</media:description>
+   <media:community>
+    <media:starRating count="10" average="5.00" min="1" max="5"/>
+    <media:statistics views="499"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

@@ -142,6 +142,11 @@ RSpec.describe News, type: :model do
         expect(news.formatted_title).to eq '📢 プレスリリース'
       end
 
+      it 'YouTube の動画のURLには📺を付与する' do
+        news = build(:news, title: 'Digest - Coolest Projects Japan 2026', url: 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA')
+        expect(news.formatted_title).to eq '📺 Digest - Coolest Projects Japan 2026'
+      end
+
       it 'その他のURLには📰を付与する' do
         news = build(:news, title: '更新情報', url: 'https://news.coderdojo.jp/2025/12/06/dojoletter')
         expect(news.formatted_title).to eq '📰 更新情報'
@@ -209,6 +214,11 @@ RSpec.describe News, type: :model do
     it 'news.coderdojo.jp のURLは「お知らせ」を返す' do
       news = build(:news, url: 'https://news.coderdojo.jp/2025/12/06/dojoletter')
       expect(news.to_type).to eq 'お知らせ'
+    end
+
+    it 'YouTube の動画のURLは「動画」を返す' do
+      news = build(:news, url: 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA')
+      expect(news.to_type).to eq '動画'
     end
 
     it 'その他のURLは「ニュース」を返す' do
