@@ -15,17 +15,26 @@ RSpec.feature "NewsSection", type: :feature do
     end
   end
 
-  # /news と同じカードで、新しい順に 6 件だけ並べる（続きは「全ての記事を読む」から）
-  scenario "新しい 6 件を、/news と同じカードで並べる" do
-    6.times { |i| create(:news, title: "記事 #{i}", published_at: (i + 2).days.ago) }
+  # /news と同じカードで、新しい順に 6 件だけ並べる（続きは「全ての記事を読む」から）。
+  # 動画は 1 つのチャンネルから 1 本まで、ほかは同じ行き先を 2 件までにし、動画などの連番でトップが埋まらないようにする
+  scenario "新しい 6 件を、動画はチャンネルごとに 1 本・ほかは行き先ごとに 2 件までにして /news と同じカードで並べる" do
+    3.times { |i| create(:news, title: "連番の動画 #{i}", url: "https://www.youtube.com/watch?v=v#{i}", channel: 'DojoCon Japan', published_at: (i + 1).hours.ago) }
+    create(:news, title: '別の動画', url: 'https://www.youtube.com/watch?v=c0', channel: 'Coolest Projects Japan', published_at: 5.hours.ago)
+    6.times { |i| create(:news, title: "記事 #{i}", url: "https://news.coderdojo.jp/#{i}/", published_at: (i + 2).days.ago) }
+    create(:news, title: '放送', url: 'https://coderdojo.jp/podcasts/1', published_at: 10.days.ago)
 
     visit root_path
 
     within 'section#news .card-grid' do
-      expect(page).to have_selector('.card-grid-item', count: 6)
+      # 動画 2 本（チャンネルごとに 1 本）・お知らせ 2 件（let! の news_item と記事 0）・放送 1 件
+      expect(page).to have_selector('.card-grid-item', count: 5)
+      expect(page).to have_content('連番の動画 0')
+      expect(page).not_to have_content('連番の動画 1')
+      expect(page).to have_content('別の動画')
       expect(page).to have_content(news_item.title)
-      expect(page).to have_content('記事 4')
-      expect(page).not_to have_content('記事 5')
+      expect(page).to have_content('記事 0')
+      expect(page).not_to have_content('記事 1')
+      expect(page).to have_content('放送')
     end
   end
 

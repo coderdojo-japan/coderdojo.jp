@@ -121,6 +121,33 @@ RSpec.describe News, type: :model do
     end
   end
 
+  # トップページの「最近の CoderDojo」は、同じ行き先が並び続けないよう、種類ごとに数を抑える
+  describe '.mixed_recent（行き先の種類ごとに数を抑えた新着）' do
+    def news_at(url, days_ago, channel: nil)
+      create(:news, url: url, published_at: days_ago.days.ago, channel: channel)
+    end
+
+    it '動画は 1 つのチャンネルから 1 本まで、ほかは種類ごとに per 件までにし、新しい順に limit 件を返す' do
+      dojocon = (1..3).map { |i| news_at("https://www.youtube.com/watch?v=d#{i}", i, channel: 'DojoCon Japan') }
+      coolest = (1..2).map { |i| news_at("https://www.youtube.com/watch?v=c#{i}", 5 + i, channel: 'Coolest Projects Japan') }
+      podcast = news_at('https://coderdojo.jp/podcasts/1', 10)
+      press   = news_at('https://prtimes.jp/main/html/rd/p/1.html', 20)
+      notices = (1..3).map { |i| news_at("https://news.coderdojo.jp/2026/1/#{i}/", 30 + i) }
+
+      expect(News.mixed_recent(limit: 6, per: 2)).to eq [dojocon[0], coolest[0], podcast, press, notices[0], notices[1]]
+    end
+
+    it 'どの種類にも当たらない URL も 1 つの種類として数える' do
+      others = (1..3).map { |i| news_at("https://example.com/#{i}", i) }
+      expect(News.mixed_recent(limit: 6, per: 2)).to eq others.first(2)
+    end
+
+    it 'DojoLetter は含めない' do
+      create(:news, title: 'DojoLetter Vol.1', url: 'https://news.coderdojo.jp/letter/', published_at: 1.day.ago)
+      expect(News.mixed_recent(limit: 6, per: 2)).to be_empty
+    end
+  end
+
   describe 'スコープ' do
     describe '.recent' do
       it '公開日時の降順で並び替える' do

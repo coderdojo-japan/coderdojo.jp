@@ -194,7 +194,7 @@
     最近の CoderDojo
   </h2>
   <br>
-  <%# /news と同じカードで、新しい順に並べる（件数は HomeController の limit） %>
+  <%# /news と同じカードで、新しい順に並べる（行き先の種類ごとの上限と件数は HomeController） %>
   <div class="card-grid">
     <% @news_items.each do |news| %>
       <%= render 'shared/card_grid_item', href: news.link_url, title: news.formatted_title,

@@ -15,12 +15,13 @@ RSpec.describe 'fetch_youtube_posts' do
   let(:feed)       { Rails.root.join('spec', 'fixtures', 'youtube_feed.xml').to_s }
   let(:empty_feed) { Rails.root.join('spec', 'fixtures', 'empty_youtube_feed.xml').to_s }
 
-  it 'チャンネルの RSS（Atom）から、動画の URL・題名・公開日時（JST）・サムネイルを取る' do
+  it 'チャンネルの RSS（Atom）から、動画の URL・題名・公開日時（JST）・サムネイル・チャンネル名を取る' do
     expect(send(:fetch_youtube_posts, feed, 'Coolest Projects Japan')).to eq [{
       'url'          => 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA',
       'title'        => 'Digest - Coolest Projects Japan 2026',
       'published_at' => '2026-04-30T06:45:28+09:00',
-      'image_url'    => 'https://i.ytimg.com/vi/Jbm3Fe7GhzA/hqdefault.jpg'
+      'image_url'    => 'https://i.ytimg.com/vi/Jbm3Fe7GhzA/hqdefault.jpg',
+      'channel'      => 'Coolest Projects Japan'
     }]
   end
 
@@ -49,5 +50,23 @@ RSpec.describe 'carry_over_youtube_posts' do
 
   it 'YouTube 以外の記事は引き継がない（その取得元から消えた記事は消える）' do
     expect(send(:carry_over_youtube_posts, [news_post], [])).to eq []
+  end
+end
+
+# news.yml に書き出す 1 件。書き出すキーを決め打ちしているので、足したキー（channel）を落とすと
+# 毎日の news:fetch で消え、トップページの動画がチャンネルを見分けられなくなる
+RSpec.describe 'news_yaml_entry' do
+  before(:all) do
+    Rake.application = Rake::Application.new
+    Rails.application.load_tasks
+  end
+
+  it 'id・url・title・published_at・image_url・channel をこの順に書き、無いキーは書かない' do
+    item = { 'channel' => 'DojoCon Japan', 'title' => '動画', 'url' => 'https://www.youtube.com/watch?v=a',
+             'published_at' => '2026-11-13T18:00:00+09:00', 'id' => 1, 'image_url' => nil, 'extra' => 'x' }
+
+    entry = send(:news_yaml_entry, item)
+    expect(entry.keys).to eq %w[id url title published_at channel]
+    expect(entry['channel']).to eq 'DojoCon Japan'
   end
 end
