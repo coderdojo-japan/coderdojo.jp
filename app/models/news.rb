@@ -18,6 +18,15 @@ class News < ApplicationRecord
 
   scope :recent, -> { order(published_at: :desc) }
 
+  # 新しい順に、行き先の種類（to_type）ごとに per 件までにして limit 件を返す。
+  # 同じ種類が続けて載った時（YouTube の連番の動画など）に、トップページがそれだけで埋まらないようにする。
+  # 種類は 5 つまでなので、新しい 50 件から選べば limit 件そろう
+  def self.mixed_recent(limit:, per:)
+    recent.where.not('title LIKE ?', 'DojoLetter%').limit(50)
+          .group_by(&:to_type).flat_map { |_, items| items.first(per) }
+          .sort_by { -it.published_at.to_i }.first(limit)
+  end
+
   validates :title,        presence: true
   validates :url,          presence: true,
                            uniqueness: true,
