@@ -39,6 +39,7 @@ RSpec.describe 'Errors', type: :request do
       with_exceptions_app do
         get '/does_not_exist'
       end
+      expect(response.body).to include('href="/"')
       expect(response.body).to include('href="https://x.com/CoderDojoJapan"')
       expect(response.body).not_to include('twitter-timeline')
       expect(response.body).not_to include('platform.twitter.com/widgets.js')
