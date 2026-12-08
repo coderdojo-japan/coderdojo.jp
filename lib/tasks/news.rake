@@ -142,7 +142,8 @@ def fetch_youtube_posts(feed_url, channel_name)
       'url'          => url,
       'title'        => entry.title.content,
       'published_at' => entry.published.content.in_time_zone('Asia/Tokyo').iso8601,
-      'image_url'    => "https://i.ytimg.com/vi/#{video_id}/hqdefault.jpg"
+      'image_url'    => "https://i.ytimg.com/vi/#{video_id}/hqdefault.jpg",
+      'channel'      => channel_name
     }
   end
 end
@@ -253,7 +254,8 @@ namespace :news do
           url:          item['url'],
           title:        item['title'],
           published_at: item['published_at'],
-          image_url:    item['image_url']
+          image_url:    item['image_url'],
+          channel:      item['channel']
         )
 
         is_new_record = news.new_record?

@@ -154,6 +154,22 @@ RSpec.describe 'news:upsert' do
     end
   end
 
+  describe '動画のチャンネル' do
+    it 'YAML の channel を DB に入れる' do
+      test_yaml_data = [
+        { 'id' => 1, 'url' => 'https://www.youtube.com/watch?v=a', 'title' => '動画', 'published_at' => '2025-12-01T09:00:00+09:00', 'channel' => 'DojoCon Japan' }
+      ]
+      original_yaml_content = File.read(news_yaml_path) if File.exist?(news_yaml_path)
+      File.write(news_yaml_path, test_yaml_data.to_yaml)
+
+      Rake::Task['news:upsert'].execute
+
+      expect(News.find(1).channel).to eq 'DojoCon Japan'
+    ensure
+      File.write(news_yaml_path, original_yaml_content) if original_yaml_content
+    end
+  end
+
   # Rakeタスクをテストごとにリロード
   before do
     Rake.application.tasks.each do |task|

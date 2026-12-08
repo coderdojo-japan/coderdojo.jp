@@ -123,17 +123,18 @@ RSpec.describe News, type: :model do
 
   # トップページの「最近の CoderDojo」は、同じ行き先が並び続けないよう、種類ごとに数を抑える
   describe '.mixed_recent（行き先の種類ごとに数を抑えた新着）' do
-    def news_at(url, days_ago)
-      create(:news, url: url, published_at: days_ago.days.ago)
+    def news_at(url, days_ago, channel: nil)
+      create(:news, url: url, published_at: days_ago.days.ago, channel: channel)
     end
 
-    it '種類ごとに per 件までにし、新しい順に limit 件を返す' do
-      videos  = (1..4).map { |i| news_at("https://www.youtube.com/watch?v=v#{i}", i) }
+    it '動画は 1 つのチャンネルから 1 本まで、ほかは種類ごとに per 件までにし、新しい順に limit 件を返す' do
+      dojocon = (1..3).map { |i| news_at("https://www.youtube.com/watch?v=d#{i}", i, channel: 'DojoCon Japan') }
+      coolest = (1..2).map { |i| news_at("https://www.youtube.com/watch?v=c#{i}", 5 + i, channel: 'Coolest Projects Japan') }
       podcast = news_at('https://coderdojo.jp/podcasts/1', 10)
       press   = news_at('https://prtimes.jp/main/html/rd/p/1.html', 20)
       notices = (1..3).map { |i| news_at("https://news.coderdojo.jp/2026/1/#{i}/", 30 + i) }
 
-      expect(News.mixed_recent(limit: 6, per: 2)).to eq [videos[0], videos[1], podcast, press, notices[0], notices[1]]
+      expect(News.mixed_recent(limit: 6, per: 2)).to eq [dojocon[0], coolest[0], podcast, press, notices[0], notices[1]]
     end
 
     it 'どの種類にも当たらない URL も 1 つの種類として数える' do

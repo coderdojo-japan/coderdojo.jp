@@ -15,12 +15,13 @@ RSpec.describe 'fetch_youtube_posts' do
   let(:feed)       { Rails.root.join('spec', 'fixtures', 'youtube_feed.xml').to_s }
   let(:empty_feed) { Rails.root.join('spec', 'fixtures', 'empty_youtube_feed.xml').to_s }
 
-  it 'チャンネルの RSS（Atom）から、動画の URL・題名・公開日時（JST）・サムネイルを取る' do
+  it 'チャンネルの RSS（Atom）から、動画の URL・題名・公開日時（JST）・サムネイル・チャンネル名を取る' do
     expect(send(:fetch_youtube_posts, feed, 'Coolest Projects Japan')).to eq [{
       'url'          => 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA',
       'title'        => 'Digest - Coolest Projects Japan 2026',
       'published_at' => '2026-04-30T06:45:28+09:00',
-      'image_url'    => 'https://i.ytimg.com/vi/Jbm3Fe7GhzA/hqdefault.jpg'
+      'image_url'    => 'https://i.ytimg.com/vi/Jbm3Fe7GhzA/hqdefault.jpg',
+      'channel'      => 'Coolest Projects Japan'
     }]
   end
 
