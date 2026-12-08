@@ -1,23 +1,23 @@
 require 'rails_helper'
 
 RSpec.feature 'ニュースの一覧のカード', type: :feature do
-  scenario '画像つきの記事は画像と題名のカードで並び、外部の記事は別タブで開く' do
+  scenario '画像つきの記事は画像と題名のカードで並び、外部の記事も同じタブで開く' do
     news = create(:news, title: '450 台のボードを寄贈', url: 'https://news.coderdojo.jp/2026/1/1/a/', image_url: 'https://news.coderdojo.jp/a.png')
 
     visit news_index_path
     card = find(".card-grid a.card-grid-item[href='#{news.url}']")
-    expect(card[:target]).to eq '_blank'
+    expect(card[:target]).to be_nil
     expect(card).to have_css("img[src='https://news.coderdojo.jp/a.png'][loading='lazy']")
     expect(card).to have_css('.card-grid-title', text: '🎁 450 台のボードを寄贈')
   end
 
-  scenario 'カードの札で、押すと何が開くかを示す（別タブで開くものには外部リンクの印を付ける）' do
+  scenario 'カードの札で、押すと何が開くかを示す（サイトの外へ移るものには外部リンクの印を付ける）' do
     video   = create(:news, title: 'Digest - Coolest Projects Japan 2026', url: 'https://www.youtube.com/watch?v=Jbm3Fe7GhzA')
     podcast = create(:news, title: '036 - DojoCon Japan 2026 ふりかえり', url: 'https://coderdojo.jp/podcasts/36')
 
     visit news_index_path
     card = find(".card-grid a.card-grid-item[href='#{video.link_url}']")
-    expect(card[:target]).to eq '_blank'
+    expect(card[:target]).to be_nil
     expect(card).to have_css('.card-grid-image .card-grid-label', text: 'YouTube で見る')
     expect(card).to have_css('.card-grid-label .fa-external-link')
 

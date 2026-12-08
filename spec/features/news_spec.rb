@@ -10,7 +10,7 @@ RSpec.feature "NewsSection", type: :feature do
     within 'section#news' do
       expect(page).to have_link(href: news_item.url)
       expect(page).to have_content(news_item.title)
-      expect(page).to have_selector("a[target='_blank']")
+      expect(page).not_to have_selector("a[target='_blank']")
       expect(page).to have_link('全ての記事を読む', href: news_index_path)
     end
   end
