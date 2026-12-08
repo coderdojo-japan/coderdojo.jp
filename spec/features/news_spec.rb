@@ -8,6 +8,8 @@ RSpec.feature "NewsSection", type: :feature do
     visit root_path(anchor: 'news')
 
     within 'section#news' do
+      # 見出しは、続きを読む /news のページと同じ名前にする
+      expect(page).to have_css('h2', text: 'CoderDojo ニュース')
       expect(page).to have_link(href: news_item.url)
       expect(page).to have_content(news_item.title)
       expect(page).not_to have_selector("a[target='_blank']")

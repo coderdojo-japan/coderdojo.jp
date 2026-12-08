@@ -121,7 +121,7 @@ RSpec.describe News, type: :model do
     end
   end
 
-  # トップページの「最近の CoderDojo」は、同じ行き先が並び続けないよう、種類ごとに数を抑える
+  # トップページの「CoderDojo ニュース」は、同じ行き先が並び続けないよう、種類ごとに数を抑える
   describe '.mixed_recent（行き先の種類ごとに数を抑えた新着）' do
     def news_at(url, days_ago, channel: nil)
       create(:news, url: url, published_at: days_ago.days.ago, channel: channel)
