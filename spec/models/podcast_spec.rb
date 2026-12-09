@@ -1,6 +1,17 @@
 require 'rails_helper'
 
 RSpec.describe Podcast, :type => :model do
+  # 概要欄の行にリンクの題名の | がそのまま入ると、GFM が表として読み、行が崩れる（35 回）。
+  # 題名の | は \| と書く（public/docs/english.md と同じ）
+  describe '概要欄の Markdown' do
+    Dir[Rails.root.join('public/podcasts/*.md')].sort.each do |path|
+      it "#{File.basename(path)} は表にならない" do
+        html = Kramdown::Document.new(File.read(path), input: 'GFM').to_html
+        expect(html).not_to include('<table')
+      end
+    end
+  end
+
   before do
     @podcast = create(:podcast)
   end
