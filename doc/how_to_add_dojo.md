@@ -20,7 +20,7 @@
 5. 同じ全国地方公共団体コードがあれば同コードの直後に、初のコードであれば `order` の昇順で適した場所を探す
 6. 下記「[データの読み方](#データの読み方申請内容と対応例)」を参考に、申請内容から新しい Dojo データを [`db/dojos.yml`](https://github.com/coderdojo-japan/coderdojo.jp/blob/main/db/dojos.yml) に追加する
 7. 下記「[統計システムへの追加](#統計システムへの追加)」を参考に、イベント管理サービスを [`db/dojo_event_services.yml`](https://github.com/coderdojo-japan/coderdojo.jp/blob/main/db/dojo_event_services.yml) に追加する
-8. 上記の作業結果をコミットし、Pull Request (PR) を送る
+8. 上記の作業結果をコミットし、Pull Request (PR) を送る（本文の冒頭に、トップページに出る新しい Dojo のカードのスクリーンショットを置く）
 9. 本番環境への反映を確認し、メールを送る前に下記「[DojoMap への反映](#dojomap-への反映)」で地図も更新する
 10. 下記「[掲載完了メールの送り方](#掲載完了メールの送り方)」で申請者に伝える
 
@@ -164,7 +164,11 @@ ActiveRecord::Base.connection.execute("SELECT setval('dojos_id_seq', coalesce((S
 
 YAML ファイルに `id` および `created_at` が追加されたことを確認できたら `:new: Add CoderDojo 那覇 in 沖縄県` といったコミットをし、Pull Request を送ります。
 
-Pull Request 例: https://github.com/coderdojo-japan/coderdojo.jp/pull/274
+Pull Request の本文の冒頭には、手元で起動したトップページの「日本各地の道場」で、
+新しい Dojo のカードが同じ都道府県の並びに出ている所のスクリーンショットを 1 枚置きます。
+レビューする人が、名前・タグ・説明文・ロゴの見え方を本文だけで確かめられるようにするためです。
+
+Pull Request 例: https://github.com/coderdojo-japan/coderdojo.jp/pull/1860 （[これまでの対応例](https://github.com/coderdojo-japan/coderdojo.jp/pulls?q=is:pr+"Add+CoderDojo") も参考にしてください）
 
 もしこの時点で「どのイベント管理サービスを使っているか」が分かっていれば、
 続けて、後述する統計システムへの追加も行なってください。
