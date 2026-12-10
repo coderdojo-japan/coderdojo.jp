@@ -27,6 +27,13 @@
 ### 以下、Dojo 情報まとめ ###
 ### (dojos.yml の追加順) ###
 
+# 八重瀬（沖縄県島尻郡八重瀬町）- Facebook で告知
+# イベント管理サービスが判明したら group_id を取得してコメントアウトを外す。
+#- dojo_id: 361
+#  name: facebook
+#  group_id:
+#  url: https://www.facebook.com/profile.php?id=61596994997596
+
 # 糸魚川（新潟県糸魚川市）
 # Doorkeeper のイベントページが公開されたら group_id を取得してコメントアウトを外す。
 #- dojo_id: 360

@@ -4768,3 +4768,15 @@
   - Scratch
   - micro:bit
   global_club_id: 86794277-80b2-4add-9d48-dad501c81642
+- id: 361
+  order: '473626'
+  created_at: '2026-12-10'
+  name: 八重瀬
+  prefecture_id: 47
+  logo: "/img/dojos/default.webp"
+  url: https://www.facebook.com/profile.php?id=61596994997596
+  description: 島尻郡八重瀬町で毎月3～4回開催
+  tags:
+  - Scratch
+  - Minecraft
+  global_club_id: f45dac0b-f8e7-4d83-98d3-172970312ee9
