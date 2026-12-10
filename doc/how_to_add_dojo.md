@@ -383,7 +383,13 @@ https://coderdojo.jp/kata#support
 <担当者名>
 ```
 
-本文の「地図アプリ」は https://map.coderdojo.jp/ へのリンクにします。
+本文の次の 3 か所はリンクにします。
+
+| 本文の語 | リンク先 |
+|---|---|
+| 地図アプリ | https://map.coderdojo.jp/ |
+| パートナー法人からの支援・サポート | https://coderdojo.jp/kata#support-programs |
+| 作成・共有されている資料・ノウハウ | https://coderdojo.jp/kata#support-docs |
 
 申請内容だけでは判断できなかったことがあれば、この返信で併せて聞くと確実です。
 （例: 参加者を限定して運営しているか = 前述の `is_private` の判断）
