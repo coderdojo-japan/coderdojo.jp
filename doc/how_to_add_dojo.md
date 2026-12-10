@@ -353,25 +353,26 @@ dojos.yml, dojo_event_services.yml の更新を GitHub に push すると、次�
 > **コミットメッセージ・Pull Request・Issue には書かないでください。**
 > このリポジトリは公開されており、あとから編集しても履歴には残ります。
 
-`<>` の箇所を書き換えて使ってください。
+`<>` の箇所を書き換えて使ってください。宛先は掲載申請の連絡先です。
+Cc や Bcc には、運営側の記録用のアドレスを入れます（このリポジトリには書きません）。
+
+件名: `CoderDojo<Dojo名>、掲載完了のお知らせ`
 
 ```
-CoderDojo<Dojo名> <代表者名>さん,
+CoderDojo<Dojo名> <代表者の名字>さん,
 
 coderdojo.jp への掲載申請ありがとうございます!
-CoderDojo Japan の<担当者名>です。
+一般社団法人 CoderDojo Japan の<担当者名>です。
 
 いただいた申請内容をベースに、以下の通り掲載が完了いたしました！
 
-https://coderdojo.jp/
-<掲載されたカードのスクリーンショット>
+<トップページに出た、新しい Dojo のカードのスクリーンショット>
+掲載箇所: https://coderdojo.jp/#dojos
+（※ 地図アプリからも表示・掲載されております。）
 
-地図からも探せるようになりました。
-https://map.coderdojo.jp/
-
-CoderDojo 運営者向けの資料や、
-CoderDojo 運営者向けのパートナー法人からのサポートなどは
-以下のページにまとめてありますので、コチラもご参考になれば幸いです。
+CoderDojo 運営者向けのパートナー法人からの支援・サポートや、
+CoderDojo 運営者向けに作成・共有されている資料・ノウハウなどは、
+以下のページにまとめてありますのでコチラもご参考になれば幸いです。
 https://coderdojo.jp/kata#support
 
 上記の他、何か気になる点などありましたら
@@ -381,6 +382,14 @@ https://coderdojo.jp/kata#support
 
 <担当者名>
 ```
+
+本文の次の 3 か所はリンクにします。
+
+| 本文の語 | リンク先 |
+|---|---|
+| 地図アプリ | https://map.coderdojo.jp/ |
+| パートナー法人からの支援・サポート | https://coderdojo.jp/kata#support-programs |
+| 作成・共有されている資料・ノウハウ | https://coderdojo.jp/kata#support-docs |
 
 申請内容だけでは判断できなかったことがあれば、この返信で併せて聞くと確実です。
 （例: 参加者を限定して運営しているか = 前述の `is_private` の判断）
