@@ -353,23 +353,24 @@ dojos.yml, dojo_event_services.yml の更新を GitHub に push すると、次�
 > **コミットメッセージ・Pull Request・Issue には書かないでください。**
 > このリポジトリは公開されており、あとから編集しても履歴には残ります。
 
-`<>` の箇所を書き換えて使ってください。
+`<>` の箇所を書き換えて使ってください。宛先は掲載申請の連絡先です。
+Cc や Bcc には、運営側の記録用のアドレスを入れます（このリポジトリには書きません）。
+
+件名: `CoderDojo<Dojo名>、掲載完了のお知らせ`
 
 ```
-CoderDojo<Dojo名> <代表者名>さん,
+CoderDojo<Dojo名> <代表者の名字>さん,
 
 coderdojo.jp への掲載申請ありがとうございます!
-CoderDojo Japan の<担当者名>です。
+一般社団法人 CoderDojo Japan の<担当者名>です。
 
 いただいた申請内容をベースに、以下の通り掲載が完了いたしました！
 
 https://coderdojo.jp/
-<掲載されたカードのスクリーンショット>
+<トップページに出た、新しい Dojo のカードのスクリーンショット>
+（地図にも掲載されています: https://map.coderdojo.jp/ ）
 
-地図からも探せるようになりました。
-https://map.coderdojo.jp/
-
-CoderDojo 運営者向けの資料や、
+CoderDojo 運営者向けの作成・共有されているドキュメントや、
 CoderDojo 運営者向けのパートナー法人からのサポートなどは
 以下のページにまとめてありますので、コチラもご参考になれば幸いです。
 https://coderdojo.jp/kata#support
