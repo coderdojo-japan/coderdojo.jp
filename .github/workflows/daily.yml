@@ -78,7 +78,7 @@ jobs:
       group: deploy-main
       cancel-in-progress: false
       queue: max
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
 
     steps:
     - name: ☑️ Checkout code
@@ -86,7 +86,7 @@ jobs:
       with:
         ref: main
 
-    # 後続の heroku releases は Heroku CLI を呼ぶが、ubuntu-24.04 のイメージには入っていない
+    # 後続の heroku releases は Heroku CLI を呼ぶが、ubuntu-latest のイメージには入っていない
     - name: 🟪 Set up Heroku CLI
       uses: ./.github/actions/setup-heroku-cli
 

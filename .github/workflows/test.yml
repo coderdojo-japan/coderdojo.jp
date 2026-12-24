@@ -62,10 +62,10 @@ jobs:
       group: deploy-main
       cancel-in-progress: false
       queue: max
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      # 後続の heroku releases は Heroku CLI を呼ぶが、ubuntu-24.04 のイメージには入っていない
+      # 後続の heroku releases は Heroku CLI を呼ぶが、ubuntu-latest のイメージには入っていない
       - uses: ./.github/actions/setup-heroku-cli
       # Heroku の API キーを第三者の action に渡さないよう、自前の action で git push する。
       # 以前の akhileshns/heroku-deploy の v4 は push 先を refs/head/main と組み立て、Heroku がビルドを
