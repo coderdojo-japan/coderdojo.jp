@@ -31,7 +31,7 @@ jobs:
     # schedule は既定ブランチでしか動かないが、workflow_dispatch は任意のブランチから起こせる。
     # その時 HEAD はそのブランチを指すので、本番と比べて偽の Issue が立つ
     if: ${{ github.ref == 'refs/heads/main' }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
 
     env:
       ISSUE_TITLE: 🚨 本番が main に追いついていません
@@ -42,7 +42,7 @@ jobs:
       with:
         persist-credentials: false
 
-    # ubuntu-24.04 のイメージに Heroku CLI は入っていない（test.yml・daily.yml と同じ）
+    # ubuntu-latest のイメージに Heroku CLI は入っていない（test.yml・daily.yml と同じ）
     - name: 🟪 Set up Heroku CLI
       uses: ./.github/actions/setup-heroku-cli
 
