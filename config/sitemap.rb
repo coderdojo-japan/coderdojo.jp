@@ -35,8 +35,14 @@ SitemapGenerator::Sitemap.create do
 
   add docs_path,        priority: 0.5
   last_commit_date = Document.first.updated_at
+  # 転送される docs は、転送先の URL を載せる（config/routes.rb）
+  moved_docs = {
+    '_calendar-yohei' => '/calendars/yohei',
+    '_calendar-kirie' => '/calendars/kirie',
+    '_thanks' => '/thanks'
+  }
   Document.all.each do |doc|
-    add doc.url, lastmod: last_commit_date, priority: 0.5
+    add moved_docs.fetch(doc.filename, doc.url), lastmod: last_commit_date, priority: 0.5
   end
 
   add teikan_path,      priority: 0.4
