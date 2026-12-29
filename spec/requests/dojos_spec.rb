@@ -541,6 +541,11 @@ RSpec.describe "Dojos", type: :request do
       expect(response.body).not_to include('https://example.com/old')
     end
 
+    it "redirects from old URL /dojos/recent (moved to /events/latest in #1567)" do
+      get "/dojos/recent"
+      expect(response).to redirect_to(activity_dojos_path)
+    end
+
     it "redirects from old URL /events/latest" do
       get "/events/latest"
       expect(response).to redirect_to(activity_dojos_path)
