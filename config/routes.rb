@@ -75,6 +75,9 @@ Rails.application.routes.draw do
   resources :dojos, only: %i(index show) do # GET /dojos.json returns dojo data as JSON
     collection do
       get :activity  # GET /dojos/activity - 道場活動状況（旧 /events/latest）
+
+      # Legacy redirect: /dojos/recent moved to /events/latest in #1567, and then to /dojos/activity
+      get :recent, to: redirect('/dojos/activity')
     end
   end
   resources :docs,     only: %i(index show)
