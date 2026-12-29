@@ -17,6 +17,9 @@ class DocsController < ApplicationController
     @doc = Document.new(params[:id])
     redirect_to root_url unless @doc.exist?
 
+    # 予定表は検索結果に出さない。robots.txt の Disallow では、既に登録されたページは消えない
+    response.set_header('X-Robots-Tag', 'noindex') if @doc.filename.start_with?('_calendar-')
+
     if @doc.content.include? "NUM_OF_"
       @doc.content.gsub! "{{ NUM_OF_JAPAN_DOJOS }}",   Dojo.active_dojos_count.to_s
       @doc.content.gsub! "{{ NUM_OF_PARTNERSHIPS }}",  Dojo::NUM_OF_PARTNERSHIPS

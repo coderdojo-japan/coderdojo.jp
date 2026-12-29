@@ -44,6 +44,19 @@ RSpec.describe 'Docs', type: :request do
       expect(response.body).to include(expected.strip)
     end
 
+    %w[/calendars/yohei /calendars/kirie /english/calendar].each do |path|
+      it "#{path}（予定表）は、検索結果に出さない" do
+        get path
+        expect(response).to have_http_status(:ok)
+        expect(response.headers['X-Robots-Tag']).to eq 'noindex'
+      end
+    end
+
+    it '予定表のほかの docs は、検索結果に出す' do
+      get '/docs/charter'
+      expect(response.headers).not_to include('X-Robots-Tag')
+    end
+
     it 'when invalid filename' do
       get doc_path('not_found')
       expect(response).to redirect_to root_url
