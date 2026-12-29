@@ -58,6 +58,29 @@ RSpec.describe '対応していない形式でのリクエスト', type: :reques
     expect(response).to have_http_status(:ok)
   end
 
+  # BooksController は render("books/...") でテンプレートを明示する。
+  # 明示した render は形式が合わないと UnknownFormat ではなく
+  # ActionView::MissingTemplate を投げるため、クローラーが Markdown を
+  # 求めると 500 になっていた（Accept: text/markdown や /sotechsha.md）。
+  describe '書籍のページ' do
+    %w[/sotechsha /sotechsha2 /sotechsha/1 /sotechsha2/1].each do |path|
+      it "#{path}.md は 406 を返す（500 にしない）" do
+        with_exceptions_app { get "#{path}.md" }
+        expect(response).to have_http_status(:not_acceptable)
+      end
+
+      it "#{path} を Accept: text/markdown で求めても 406 を返す" do
+        with_exceptions_app { get path, headers: { 'Accept' => 'text/markdown' } }
+        expect(response).to have_http_status(:not_acceptable)
+      end
+
+      it "#{path} の HTML は従来どおり 200 を返す" do
+        with_exceptions_app { get path }
+        expect(response).to have_http_status(:ok)
+      end
+    end
+  end
+
   # rambulance はエラーページを描画できないときの保険として
   # request.formats に text/plain を足す。ところが :md を
   # `Mime::Type.register 'text/markdown', :md, %w( text/plain )` と登録すると
