@@ -36,6 +36,9 @@ SitemapGenerator::Sitemap.create do
   add docs_path,        priority: 0.5
   last_commit_date = Document.first.updated_at
   Document.all.each do |doc|
+    # 記録用ページは載せない（資料集の一覧と同じ基準 → DocsController#index）
+    next if doc.filename.start_with?('_')
+
     add doc.url, lastmod: last_commit_date, priority: 0.5
   end
 
