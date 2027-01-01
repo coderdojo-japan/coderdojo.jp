@@ -11,7 +11,7 @@ workflows:
         - 'yasslab/claude_review_action@main'
     '.github/workflows/codeql-analysis.yml':
         - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v4.39.4'
+        - 'github/codeql-action@v4.39.7'
     '.github/workflows/daily.yml':
         - 'actions/checkout@v7.0.1'
         - 'ruby/setup-ruby@v1.353.0'
@@ -47,9 +47,9 @@ dependencies:
         commit: 'sha1-21025c705c08248db411dc16f3619e6b5f9ea21a'
         owner_id: 27347476
         repo_id: 371068214
-    'github/codeql-action@v4.39.4':
-        ref: 'v4.39.4'
-        commit: 'sha1-1bd86f2fdb4b86187fa4059f16f31a3202acc9ea'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6':
