@@ -40,7 +40,7 @@ gem 'kramdown-parser-gfm'
 # https://coderdojo.jp/events
 gem 'faraday'
 gem 'koala'
-gem 'chartkick', '5.3.0'  # /stats のグラフ（Chart.js）
+gem 'chartkick', '5.3.2'  # /stats のグラフ（Chart.js）
 gem 'connpass_api_v2' # https://github.com/sue445/connpass_api_v2-ruby
 
 # Protect from attacks for Security
@@ -64,7 +64,7 @@ end
 
 group :development, :test do
   gem 'rake'
-  gem 'rspec-rails', '~> 8.1.0'
+  gem 'rspec-rails', '~> 8.1.2'
   gem 'rspec-retry'
 
   gem 'capybara'

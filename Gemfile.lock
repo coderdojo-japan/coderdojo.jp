@@ -88,9 +88,9 @@ GEM
     backport (1.2.0)
     base64 (0.3.0)
     benchmark (0.5.0)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     bindex (0.8.1)
-    bootsnap (1.26.2)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     bootstrap-sass (3.4.1)
       autoprefixer-rails (>= 5.2.1)
@@ -108,7 +108,7 @@ GEM
       regexp_parser (>= 1.5, < 3.0)
       xpath (~> 3.2)
     cgi (0.5.2)
-    chartkick (5.3.0)
+    chartkick (5.3.2)
     childprocess (5.1.0)
       logger (~> 1.5)
     commander (5.0.0)
@@ -118,16 +118,16 @@ GEM
     connpass_api_v2 (0.1.2)
       faraday (>= 2.0.0)
       faraday-mashify
-    crass (1.0.8)
-    csv (3.3.7)
+    crass (1.0.10)
+    csv (3.4.0)
     date (3.6.0)
     diff-lcs (1.6.2)
     dotenv (3.2.0)
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.2.3)
-    erb (6.0.7)
+    drb (2.3.2)
+    erb (6.1.0)
     erubi (1.13.1)
     execjs (2.10.2)
       json (>= 2)
@@ -136,7 +136,7 @@ GEM
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
-    faraday (2.15.1)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -169,7 +169,7 @@ GEM
     highline (3.0.1)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    io-console (0.9.5)
+    io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
@@ -179,7 +179,7 @@ GEM
     jbuilder (2.15.1)
       actionview (>= 7.0.0)
       activesupport (>= 7.0.0)
-    json (3.2.0)
+    json (3.3.2)
     koala (3.8.0)
       addressable
       base64
@@ -228,9 +228,9 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     multipart-post (2.4.1)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-imap (0.6.8)
@@ -242,7 +242,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.20.0)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -264,9 +264,9 @@ GEM
       racc (~> 1.4)
     observer (0.1.2)
     open3 (0.2.1)
-    openssl (4.0.2)
+    openssl (4.1.0)
     ostruct (0.6.3)
-    parallel (2.3.0)
+    parallel (2.3.1)
     parlour (9.1.2)
       commander (~> 5.0)
       parser
@@ -275,27 +275,13 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pg (1.7.0)
-    pg (1.7.0-aarch64-linux)
-    pg (1.7.0-aarch64-linux-musl)
-    pg (1.7.0-arm64-darwin)
-    pg (1.7.0-x86_64-darwin)
-    pg (1.7.0-x86_64-linux)
-    pg (1.7.0-x86_64-linux-musl)
+    pg (1.7.1)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-aarch64-linux-musl)
-    prism (2.1.0-arm-linux-gnu)
-    prism (2.1.0-arm-linux-musl)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
-    prism (2.1.0-x86_64-linux-musl)
+    prism (2.3.0)
     public_suffix (7.1.0)
-    puma (8.1.5)
+    puma (8.2.1)
       nio4r (~> 2.0)
     puma_worker_killer (1.0.0)
       bigdecimal (>= 2.0)
@@ -362,31 +348,31 @@ GEM
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
       ffi (~> 1.0)
-    rbs (4.2.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    regexp_parser (2.14.2)
+    reline (0.8.0)
+      io-console (~> 0.9)
     reverse_markdown (3.1.0)
       nokogiri
-    rexml (3.4.4)
+    rexml (3.5.3)
     rinku (2.0.6)
-    rspec-core (3.13.7)
+    rspec-core (3.13.8)
       rspec-support (~> 3.13.0)
-    rspec-expectations (3.13.6)
+    rspec-expectations (3.13.7)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-mocks (3.13.9)
+    rspec-mocks (3.13.10)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-rails (8.1.0)
+    rspec-rails (8.1.2)
       actionpack (>= 7.2)
       activesupport (>= 7.2)
       railties (>= 7.2)
@@ -396,8 +382,8 @@ GEM
       rspec-support (>= 3.13.0, < 5.0.0)
     rspec-retry (0.6.2)
       rspec-core (> 3.3)
-    rspec-support (3.13.8)
-    rss (0.3.3)
+    rspec-support (3.13.9)
+    rss (0.3.4)
       rexml
     rubocop (1.93.0)
       json (>= 2.3)
@@ -439,7 +425,7 @@ GEM
       logger
     sitemap_generator (7.1.1)
       builder (~> 3.0)
-    solargraph (0.62.2)
+    solargraph (0.63.0)
       ast (~> 2.4.3)
       backport (~> 1.2)
       benchmark (~> 0.4)
@@ -464,7 +450,7 @@ GEM
       yard (~> 0.9, >= 0.9.24)
       yard-activesupport-concern (~> 0.0)
       yard-solargraph (~> 0.1)
-    sorbet-runtime (0.6.13729)
+    sorbet-runtime (0.6.13820)
     sord (7.1.0)
       commander (~> 5.0)
       parlour (~> 9.1)
@@ -483,7 +469,7 @@ GEM
       sprockets (>= 3.0.0)
     stackprof (0.2.28)
     thor (1.5.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
     timeout (0.6.1)
     tsort (0.2.0)
     tzinfo (2.0.6)
@@ -491,7 +477,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     web-console (4.3.0)
       actionview (>= 8.0.0)
@@ -504,12 +490,12 @@ GEM
     woothee (1.13.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    yard (0.9.46)
+    yard (0.9.49)
     yard-activesupport-concern (0.0.1)
       yard (>= 0.8)
     yard-solargraph (0.1.0)
       yard (~> 0.9)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux
@@ -529,7 +515,7 @@ DEPENDENCIES
   bootstrap-sass
   brakeman
   capybara
-  chartkick (= 5.3.0)
+  chartkick (= 5.3.2)
   connpass_api_v2
   csv
   dotenv-rails
@@ -559,7 +545,7 @@ DEPENDENCIES
   rake
   rambulance
   rinku
-  rspec-rails (~> 8.1.0)
+  rspec-rails (~> 8.1.2)
   rspec-retry
   rss
   ruby-mp3info
