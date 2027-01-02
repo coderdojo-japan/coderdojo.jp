@@ -328,6 +328,113 @@
   evented_at: 2026-02-22 10:00
   participants: 8
 
+# 2025/01..2025/12 CoderDojo 稲沢正明寺 https://coderdojo-inazawash.com/news/
+# 募集は Peatix（人数は非公開）。開催報告の「ニンジャ」の人数を数えた。2025-01-18 は出張イベント（あいち下水道科学館）。
+# 報告の無い回（2025-12-20 #102 など）は入れていない。
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-251123/
+  evented_at: 2025-11-23 09:40
+  participants: 7
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-251108/
+  evented_at: 2025-11-08 09:40
+  participants: 7
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-251004/
+  evented_at: 2025-10-04 09:40
+  participants: 7
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250923/
+  evented_at: 2025-09-23 09:40
+  participants: 11
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250824/
+  evented_at: 2025-08-24 09:40
+  participants: 7
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250811/
+  evented_at: 2025-08-11 09:40
+  participants: 13
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250720/
+  evented_at: 2025-07-20 09:40
+  participants: 11
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250713/
+  evented_at: 2025-07-13 09:40
+  participants: 8
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250628/
+  evented_at: 2025-06-28 09:40
+  participants: 7
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250601/
+  evented_at: 2025-06-01 09:40
+  participants: 12
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250426/
+  evented_at: 2025-04-26 09:40
+  participants: 8
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250412/
+  evented_at: 2025-04-12 09:40
+  participants: 5
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250329/
+  evented_at: 2025-03-29 09:40
+  participants: 14
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250316/
+  evented_at: 2025-03-16 09:40
+  participants: 16
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250223/
+  evented_at: 2025-02-23 09:40
+  participants: 13
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250201/
+  evented_at: 2025-02-01 09:40
+  participants: 6
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250126/
+  evented_at: 2025-01-26 09:40
+  participants: 13
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250118/
+  evented_at: 2025-01-18 09:40
+  participants: 8
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-250111/
+  evented_at: 2025-01-11 09:40
+  participants: 11
+
+# 2025/04..2025/12 CoderDojoさが https://www.facebook.com/CoderDojoSAGA
+# 開催報告の投稿にある「ニンジャ◯名」を数えた。報告に人数が無い回（2025-06-29・2025-09-28）は入れていない。
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid02vbMwt54kTxuHradVZVDqNwvwugwk8tuir82MCHTe9wX2xVovedgYyTLhx4s6sLhbl
+  evented_at: 2025-12-21 10:00
+  participants: 11
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid025Yz3JMMVEvuhcmwJzDk6XUagSBDe952TQhXcj5rLrNQaWKkpHEVZgrG4DBFt9eqol
+  evented_at: 2025-11-16 10:00
+  participants: 10
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0p4J3dqHBXZd4cJkq7UoJotsYSmxBCaNfYBA6d3nsGeiNAjYYmM4i4LQkH9BzFf4ql
+  evented_at: 2025-08-31 10:00
+  participants: 17
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0fbHYYdzTaWM3ZFLBECJbwKtwj1bnTpgiMWeVHktUrdKusoPe233ZYfGQ31GWPPi5l
+  evented_at: 2025-07-27 10:00
+  participants: 8
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0A1GUY7qk7E8YDReUtuCmJugT1K8F2evduuTZ3YaZqdkpy4NuGAsDAQJbPWGuSB7jl
+  evented_at: 2025-05-25 10:00
+  participants: 8
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid02KjE9sUPkn5HXbXjqbY5xFwi2pBZaxQZjaSEeEnKVgwmM6nreMNPgCUjk8mDWeULFl
+  evented_at: 2025-04-27 10:00
+  participants: 21
+
 # 2023/01..2025/04 CoderDojo佐賀 https://www.facebook.com/CoderDojoSAGA
 - dojo_id:  269
   event_url: https://www.facebook.com/share/p/1DTRLhfars/
