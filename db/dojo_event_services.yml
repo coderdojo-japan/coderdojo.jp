@@ -309,10 +309,10 @@
 #  url: https://coderdojo-nishishinjuku.connpass.com/
 
 # 藤江 (兵庫)
-#- dojo_id: 314
-#  name: note
-#  group_id:
-#  url: https://note.com/coderdojofujie/
+- dojo_id: 314
+  name: connpass
+  group_id: 14320
+  url: https://coderdojofujie.connpass.com/
 
 # 平和島 (東京)
 - dojo_id: 313
@@ -327,11 +327,10 @@
   url: https://coderdojo-inagekaigan.connpass.com/
 
 # 柏の葉（千葉）
-# 現在実験的に connpass に移行中。ただしグループアカウントではないため登録できない。
-#- dojo_id: 311
-#  name:
-#  group_id:
-#  url: https://www.coderdojo-kashiwa.com/
+- dojo_id: 311
+  name: connpass
+  group_id: 15705
+  url: https://kashiwa-no-ha.connpass.com/
 
 # 豊中南（大阪）
 - dojo_id: 310
@@ -1577,11 +1576,11 @@
   group_id: 1928416637480111
   url: https://www.facebook.com/coderdojomomochi/
 
-# 南柏 (独自システムからconnpassに移行。ただしグループではないためID取得ができない)
-#- dojo_id: 112
-#  name: connpass
-#  group_id:
-#  url: https://connpass.com/event/297789/
+# 南柏（千葉）
+- dojo_id: 112
+  name: connpass
+  group_id: 15704
+  url: https://minami-kashiwa.connpass.com/
 
 # 三好
 - dojo_id: 111
