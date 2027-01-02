@@ -47,7 +47,7 @@
 - id: 100
   order: '012319'
   created_at: '2017-09-20'
-  note: 2024-07-21 https://www.facebook.com/CoderDojoEniwa/posts/pfbid0SfrehQRyN9LS78ewt6y2coxHiKhvy1ddg77zCBhZoKyqBD4MYrK8XH9FhKDBJXF2l
+  note: 2025-06-29 https://x.com/yokokawa/status/1939140515431358606
   name: 恵庭
   prefecture_id: 1
   url: https://recoderdojoeniwa.github.io/HomePage/
@@ -908,7 +908,7 @@
 - id: 86
   order: '122041'
   created_at: '2017-05-16'
-  note: Active - Forms 管理に移行 - https://funabashi.coderdojo.chiba.jp/
+  note: 2026-12-19 https://x.com/Poteto143/status/2134230025016856813 Active - Forms 管理に移行 - https://funabashi.coderdojo.chiba.jp/
   name: 船橋
   prefecture_id: 12
   url: https://funabashi.coderdojo.chiba.jp/
@@ -922,7 +922,7 @@
 - id: 83
   order: '122068'
   created_at: '2017-04-27'
-  note: Active - Facebook イベントで確認可能 https://www.facebook.com/coderdojokisarazu/events/
+  note: 2026-11-21 https://www.facebook.com/events/2088442415143843/ Active - Facebook イベントで確認可能 https://www.facebook.com/coderdojokisarazu/events/
   name: 木更津
   prefecture_id: 12
   url: https://www.facebook.com/coderdojokisarazu/
@@ -1303,6 +1303,7 @@
 - id: 315
   order: '131041'
   created_at: '2023-11-16'
+  note: 2025-07-05 https://x.com/Dojo_Shinjuku/status/1941341940378894743
   name: 新宿
   prefecture_id: 13
   url: https://connpass.com/user/coderdojo_okubo/open/
@@ -1984,7 +1985,7 @@
 - id: 296
   order: '142042'
   created_at: '2022-12-28'
-  note: Active - Google フォームで管理 https://goo.gl/forms/7AEZ5irtIANahsZw1
+  note: 2026-09-20 https://www.facebook.com/events/4551404648425744/ Active - Google フォームで管理 https://goo.gl/forms/7AEZ5irtIANahsZw1
   name: 大船
   prefecture_id: 14
   url: https://www.facebook.com/CoderDojoOfuna/
@@ -2142,6 +2143,7 @@
 - id: 299
   order: '162027'
   created_at: '2023-04-28'
+  note: 2026-11-14 https://www.facebook.com/events/1131532562594723/
   name: たかおか
   prefecture_id: 16
   url: https://coderdojo-takaoka.org/
@@ -2185,6 +2187,7 @@
 - id: 309
   order: '162078'
   created_at: '2023-09-07'
+  note: 2026-12-26 https://x.com/Y_S_Museum/status/2136612966267253143
   name: 黒部
   prefecture_id: 16
   url: http://coderdojo-kurobe.org/
@@ -2244,6 +2247,7 @@
 - id: 298
   order: '163228'
   created_at: '2023-02-24'
+  note: 2025-10-18 https://www.facebook.com/coderdojo.kamiichi/posts/pfbid0q69BQtsgGw8s2Xij5idxKDgpGV8N1BH4mNtaBuTjek6Ywq5FAXeSJQoe9YPAY3J6l
   name: 上市
   prefecture_id: 16
   url: https://www.facebook.com/coderdojo.kamiichi
@@ -2584,6 +2588,7 @@
 - id: 330
   order: '222071'
   created_at: '2024-12-09'
+  note: 2025-11-22 https://www.instagram.com/coderdojofujinomiya/p/DQ-zFCIk5H1/
   name: 富士宮
   prefecture_id: 22
   url: https://coderdojo-fujinomiya.site/
@@ -3293,6 +3298,7 @@
 - id: 291
   order: '272124'
   created_at: '2022-11-18'
+  note: 2026-12-11 https://x.com/CoderDojoYao/status/2131405265090273684
   name: 八尾
   prefecture_id: 27
   url: https://www.facebook.com/profile.php?id=100087493006122
@@ -3797,7 +3803,7 @@
 - id: 131
   order: '312011'
   created_at: '2018-02-22'
-  note: Active - Facebook イベントで管理 https://www.facebook.com/CoderDojoTottori/events/
+  note: 2026-10-17 https://www.facebook.com/groups/coderdojo.jp/posts/29149878298032192/ Active - Facebook イベントで管理 https://www.facebook.com/CoderDojoTottori/events/
   name: 鳥取
   prefecture_id: 31
   url: https://sites.google.com/view/coderdojo-tottori
@@ -3813,7 +3819,7 @@
 - id: 224
   order: '320005'
   created_at: '2019-09-06'
-  note: 2024-11-22 から別イベント管理サービスを使用 https://reserva.be/iwapro/news?search_osh_no=46684&mode=list_detail
+  note: 2026-12-20 https://x.com/smalruby/status/2134565938427203693 2024-11-22 から別イベント管理サービスを使用 https://reserva.be/iwapro/news?search_osh_no=46684&mode=list_detail
   name: 大田・邑南、他
   prefecture_id: 32
   url: https://iwapro.connpass.com/
@@ -3857,7 +3863,7 @@
 - id: 245
   order: '325015'
   created_at: '2020-03-10'
-  note: 2024-06-23 https://coderdojo-tsuwano.connpass.com/event/322734/
+  note: 2026-05-28 https://coderdojo-tsuwano.com/
   name: 津和野
   prefecture_id: 32
   url: https://coderdojo-tsuwano.com/
@@ -4135,7 +4141,7 @@
 - id: 188
   order: '363421'
   created_at: '2018-12-13'
-  note: Active - 独自サービスでイベント管理 https://www.in-kamiyama.jp/events
+  note: 2026-10-16 https://x.com/motohasystem/status/2111049180391305547 Active - 独自サービスでイベント管理 https://www.in-kamiyama.jp/events
   name: 神山
   prefecture_id: 36
   url: https://coderdojokamiyama.netlify.app/
