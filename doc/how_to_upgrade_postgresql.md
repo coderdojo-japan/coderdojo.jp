@@ -175,7 +175,7 @@ psql -d postgres -c "SELECT version();"
 
 ```bash
 # ローカル DB を削除してから本番データをプル
-bin/drop_db_and_fetch_from_heroku
+script/drop_db_and_fetch_from_heroku
 
 # マイグレーションを実行（必要に応じて）
 bundle exec rails db:migrate
