@@ -2766,6 +2766,8 @@
 - id: 304
   order: '232238'
   created_at: '2023-07-28'
+  inactivated_at: '2025-04-20'
+  note: 2024-04-20 https://coderdojo-obu-t.connpass.com/event/308234/
   name: 大府共和
   prefecture_id: 23
   url: https://coderdojo-obu-t.connpass.com/
