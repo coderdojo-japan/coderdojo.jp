@@ -3117,6 +3117,8 @@
 - id: 193
   order: '272035'
   created_at: '2019-01-16'
+  inactivated_at: '2025-07-14'
+  note: 2024-07-14 https://coderdojo-toyonaka.connpass.com/event/317355/
   name: とよなか
   prefecture_id: 27
   url: https://coderdojo-toyonaka.connpass.com/
