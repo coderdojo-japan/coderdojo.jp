@@ -1576,11 +1576,11 @@
   group_id: 1928416637480111
   url: https://www.facebook.com/coderdojomomochi/
 
-# 南柏 (独自システムからconnpassに移行。ただしグループではないためID取得ができない)
-#- dojo_id: 112
-#  name: connpass
-#  group_id:
-#  url: https://connpass.com/event/297789/
+# 南柏（千葉）
+- dojo_id: 112
+  name: connpass
+  group_id: 15704
+  url: https://minami-kashiwa.connpass.com/
 
 # 三好
 - dojo_id: 111
