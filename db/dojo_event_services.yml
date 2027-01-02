@@ -309,10 +309,10 @@
 #  url: https://coderdojo-nishishinjuku.connpass.com/
 
 # 藤江 (兵庫)
-#- dojo_id: 314
-#  name: note
-#  group_id:
-#  url: https://note.com/coderdojofujie/
+- dojo_id: 314
+  name: connpass
+  group_id: 14320
+  url: https://coderdojofujie.connpass.com/
 
 # 平和島 (東京)
 - dojo_id: 313
