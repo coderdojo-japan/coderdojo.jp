@@ -24,11 +24,59 @@
 #
 
 # 2026
-# ...
-# - dojo_id:
-#   event_url:
-#   evented_at:
-#   participants:
+# ID 109: CoderDojo 滝沢 as DojoCon Japan 2026
+# ［入場チケット］［18歳以上専用］DojoCon Japan 2026
+- dojo_id: 109
+  event_url: https://dojocon-japan.doorkeeper.jp/events/198206
+  evented_at: 2026-11-01 09:50
+  participants: 78
+# ［入場チケット］［18歳未満同伴者 1］DojoCon Japan 2026
+- dojo_id: 109
+  event_url: https://dojocon-japan.doorkeeper.jp/events/198208
+  evented_at: 2026-11-01 09:50
+  participants: 10
+# ［入場チケット］［18歳未満同伴者 2］DojoCon Japan 2026
+- dojo_id: 109
+  event_url: https://dojocon-japan.doorkeeper.jp/events/198218
+  evented_at: 2026-11-01 09:50
+  participants: 4
+# ［入場チケット］［18歳未満同伴者 3］DojoCon Japan 2026
+- dojo_id: 109
+  event_url: https://dojocon-japan.doorkeeper.jp/events/198219
+  evented_at: 2026-11-01 09:50
+  participants: 1
+# ［入場チケット］［18歳未満同伴者 4］DojoCon Japan 2026
+- dojo_id: 109
+  event_url: https://dojocon-japan.doorkeeper.jp/events/198220
+  evented_at: 2026-11-01 09:50
+  participants: 0
+
+# ID 2: CoderDojo 瑞穂 as Coolest Projects Japan 2026
+# ［入場チケット］［18歳以上専用］Coolest Projects Japan 2026
+- dojo_id: 2
+  event_url: https://coolestprojectsjapan.doorkeeper.jp/events/194155
+  evented_at: 2026-03-29 10:00
+  participants: 181
+# ［入場チケット］［18歳未満同伴者 1］Coolest Projects Japan 2026
+- dojo_id: 2
+  event_url: https://coolestprojectsjapan.doorkeeper.jp/events/194326
+  evented_at: 2026-03-29 10:00
+  participants: 110
+# ［入場チケット］［18歳未満同伴者 2］Coolest Projects Japan 2026
+- dojo_id: 2
+  event_url: https://coolestprojectsjapan.doorkeeper.jp/events/194329
+  evented_at: 2026-03-29 10:00
+  participants: 41
+# ［入場チケット］［18歳未満同伴者 3］Coolest Projects Japan 2026
+- dojo_id: 2
+  event_url: https://coolestprojectsjapan.doorkeeper.jp/events/194330
+  evented_at: 2026-03-29 10:00
+  participants: 7
+# ［入場チケット］［18歳未満同伴者 4］Coolest Projects Japan 2026
+- dojo_id: 2
+  event_url: https://coolestprojectsjapan.doorkeeper.jp/events/194332
+  evented_at: 2026-03-29 10:00
+  participants: 8
 
 # 2025
 # ID 54: CoderDojo 久留米 as DojoCon Japan 2025
@@ -61,6 +109,224 @@
 # NOTE: 平野 @ YOZORA LABO の 2025-08-09 の回は、connpass 集計が止まっていた間に
 #       ここへ手動で追加されていた。集計の復旧により connpass から取得できるようになり
 #       (参加者数も API と同じ 2 人)、event_url が重複するため、この項目は削除した。
+
+# 2026/01..2026/12 CoderDojo となみ https://coderdojo-tonami.org/info/
+# 開催報告の「N人のニンジャ」を数えた（2026 年の分。必要なら 2025 年以前も別途追加する）。
+# 開催の時刻は報告に無いので 10:00 とした。人数の書かれていない回（第 254・271 回）は入れていない。
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/281th-weekry/
+  evented_at: 2026-12-19 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry-2-4-5/
+  evented_at: 2026-12-12 10:00
+  participants: 8
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry-2-4-4/
+  evented_at: 2026-12-05 10:00
+  participants: 8
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry-2-4-3/
+  evented_at: 2026-11-28 10:00
+  participants: 7
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/277th-weekry/
+  evented_at: 2026-11-21 10:00
+  participants: 6
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry-2-4-2/
+  evented_at: 2026-11-14 10:00
+  participants: 7
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry-2-3/
+  evented_at: 2026-11-07 10:00
+  participants: 5
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry-2-2/
+  evented_at: 2026-10-24 10:00
+  participants: 10
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/272th-weekry/
+  evented_at: 2026-10-10 10:00
+  participants: 3
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/270th-weekry/
+  evented_at: 2026-09-26 10:00
+  participants: 11
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/260th-weekry-2/
+  evented_at: 2026-07-11 10:00
+  participants: 10
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/261st-weekry/
+  evented_at: 2026-07-04 10:00
+  participants: 7
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/260th-weekry/
+  evented_at: 2026-06-27 10:00
+  participants: 11
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/259th-weekry/
+  evented_at: 2026-06-20 10:00
+  participants: 9
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/258th-weekry/
+  evented_at: 2026-06-13 10:00
+  participants: 3
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/257th-weekry/
+  evented_at: 2026-06-06 10:00
+  participants: 5
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/256th-weekry/
+  evented_at: 2026-05-30 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/255th-weekry/
+  evented_at: 2026-05-23 10:00
+  participants: 2
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/253rd-weekry/
+  evented_at: 2026-05-09 10:00
+  participants: 6
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/252nd-weekry/
+  evented_at: 2026-04-25 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/251st-weekry/
+  evented_at: 2026-04-11 10:00
+  participants: 5
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/250tht-weekry/
+  evented_at: 2026-04-04 10:00
+  participants: 3
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/249th-weekry/
+  evented_at: 2026-03-28 10:00
+  participants: 2
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/248th-weekry/
+  evented_at: 2026-03-21 10:00
+  participants: 7
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/247th-weekry/
+  evented_at: 2026-03-14 10:00
+  participants: 5
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/246th-weekry/
+  evented_at: 2026-03-07 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/245th-weekry/
+  evented_at: 2026-02-28 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/244th-weekry/
+  evented_at: 2026-02-21 10:00
+  participants: 6
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/243rd-weekry/
+  evented_at: 2026-02-14 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/242nd-weekry/
+  evented_at: 2026-02-07 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/241st-weekry/
+  evented_at: 2026-01-31 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/240th-weekry/
+  evented_at: 2026-01-24 10:00
+  participants: 8
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/239th-weekry/
+  evented_at: 2026-01-17 10:00
+  participants: 4
+- dojo_id:  257
+  event_url: https://coderdojo-tonami.org/info/238th-weekry/
+  evented_at: 2026-01-10 10:00
+  participants: 3
+
+# 2026/01..2026/12 CoderDojo 稲沢正明寺 https://coderdojo-inazawash.com/news/
+# 募集は Peatix（人数は非公開）。開催報告の「ニンジャ（現地）」の人数を数えた（2026 年の分。必要なら 2025 年以前も別途追加する）。
+# 2026-05-31 の回は、曜日と Peatix の #107 で 2026 年と確認した。
+# 報告の無い回（2026-04-18 #106・2026-06-27 など）は入れていない。
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-261220/
+  evented_at: 2026-12-20 09:40
+  participants: 9
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-261114/
+  evented_at: 2026-11-14 09:40
+  participants: 3
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-261101/
+  evented_at: 2026-11-01 09:40
+  participants: 7
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260927/
+  evented_at: 2026-09-27 09:40
+  participants: 6
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260830/
+  evented_at: 2026-08-30 09:40
+  participants: 4
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260816/
+  evented_at: 2026-08-16 09:40
+  participants: 5
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260719/
+  evented_at: 2026-07-19 09:40
+  participants: 8
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260531/
+  evented_at: 2026-05-31 09:40
+  participants: 10
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260404/
+  evented_at: 2026-04-04 09:40
+  participants: 4
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260314/
+  evented_at: 2026-03-14 09:40
+  participants: 4
+- dojo_id:  235
+  event_url: https://coderdojo-inazawash.com/report-260118/
+  evented_at: 2026-01-18 09:40
+  participants: 12
+
+# 2026/01..2026/12 CoderDojoさが https://www.facebook.com/CoderDojoSAGA
+# 開催報告の投稿にある「ニンジャ◯名」を数えた（2026 年の分。必要なら 2025 年以前も別途追加する）。
+# 告知だけで報告が無い回（2026-01・03・04・06〜09 など）は入れていない。
+# 2026-05-16・17 の電子工作ワークショップは、2 日間の合計（ニンジャ 25 名）を 1 回として入れた。
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid02Em2DDQ1Qy7xAWJiLBrfG6mWURG9ZRkXd7FZEWsGmCu8zRB3eRyAYGuzprDPWDTYRl
+  evented_at: 2026-12-20 10:00
+  participants: 10
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0MEGXzzBCH7YZTXvUNPxvRZsmgDqspoNZDU9SDbKfrSxf8QkGnjhknPrDNxKrg8gml
+  evented_at: 2026-11-22 10:00
+  participants: 9
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0vekNDaMvgPQrNnJRsr7k4Yks5epDuzDVmW7LvQagkYepiD28ftRqVx5dUBXL6Agcl
+  evented_at: 2026-10-25 10:00
+  participants: 9
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0EwqMagdGK2Sm2QCYTiwfBbbXAKzT8WSXtiFUEHp4QZwCKjXEW2QF16j8xumWgs4vl
+  evented_at: 2026-05-31 10:00
+  participants: 15
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid034ZKZ9MbRUN53QLHPYTACPFg5mu1UVrbYc6R4dZmAY8ioGgyvwMtmedTFSh3r5QRdl
+  evented_at: 2026-05-16 10:00
+  participants: 25
+- dojo_id:  269
+  event_url: https://www.facebook.com/CoderDojoSAGA/posts/pfbid0eUxge2p6vo6AqNVAScWmZcnd1kG2ZUPr1Gi8TUfwySoHfnFUwChecJ6WNXxxqyasl
+  evented_at: 2026-02-22 10:00
+  participants: 8
 
 # 2023/01..2025/04 CoderDojo佐賀 https://www.facebook.com/CoderDojoSAGA
 - dojo_id:  269
