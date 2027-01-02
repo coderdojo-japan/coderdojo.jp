@@ -4736,6 +4736,8 @@
 - id: 57
   order: '473251'
   created_at: '2016-12-19'
+  inactivated_at: '2025-03-03'
+  note: 2024-03-03 https://coderdojo-kadena.connpass.com/event/310065/
   name: 嘉手納
   prefecture_id: 47
   url: https://coderdojokadena.hatenablog.jp/
